@@ -1,0 +1,291 @@
+{
+  "model": "gemma3n:e2b",
+  "runs": 3,
+  "timestamp": "2026-11-07T14:47:54.394Z",
+  "node": "v24.21.0",
+  "thinkParam": "accepted",
+  "warmupMs": 5660,
+  "aggregate": {
+    "count": 15,
+    "medianMs": 2358,
+    "minMs": 1332,
+    "maxMs": 2976,
+    "verdict": "偏慢 >1.5s"
+  },
+  "samples": [
+    {
+      "id": "prose",
+      "firstMs": 2976,
+      "medianMs": 2918,
+      "minMs": 2574,
+      "maxMs": 2976,
+      "runs": 3,
+      "cjkRatio": 0.425,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "用户想要将推理文本翻译成中文并进行流式传输。先检查一下 slot registry。我需要降低 assistant-step  entries 的优先级，这样内置的渲染器才能被包裹。 session log 必须保持不变。 [probe-screen-mw6ippga-3]",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 2976,
+          "timing": {
+            "loadDuration": 791125,
+            "promptEvalCount": 410,
+            "promptEvalDuration": 1117501000,
+            "evalCount": 60,
+            "evalDuration": 1851886000
+          },
+          "output": "用户想要将推理文本翻译成中文并进行流式传输。先检查一下 slot registry。我需要降低 assistant-step  entries 的优先级，这样内置的渲染器才能被包裹。 session log 必须保持不变。 [probe-screen-mw6ippga-1]"
+        },
+        {
+          "ms": 2918,
+          "timing": {
+            "loadDuration": 802917,
+            "promptEvalCount": 410,
+            "promptEvalDuration": 1044820999,
+            "evalCount": 60,
+            "evalDuration": 1867552000
+          },
+          "output": "用户想要将推理文本翻译成中文并进行流式传输。先检查一下 slot registry。我需要降低 assistant-step  entries 的优先级，这样内置的渲染器才能被包裹。 session log 必须保持不变。 [probe-screen-mw6ippga-2]"
+        },
+        {
+          "ms": 2574,
+          "timing": {
+            "loadDuration": 760708,
+            "promptEvalCount": 410,
+            "promptEvalDuration": 877683000,
+            "evalCount": 60,
+            "evalDuration": 1689656000
+          },
+          "output": "用户想要将推理文本翻译成中文并进行流式传输。先检查一下 slot registry。我需要降低 assistant-step  entries 的优先级，这样内置的渲染器才能被包裹。 session log 必须保持不变。 [probe-screen-mw6ippga-3]"
+        }
+      ]
+    },
+    {
+      "id": "markdown",
+      "firstMs": 2358,
+      "medianMs": 2358,
+      "minMs": 2344,
+      "maxMs": 2363,
+      "runs": 3,
+      "cjkRatio": 0.551,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "- 第 1 步：读取配置文件。\n- 第 2 步：修改加载器，以便插入新行。\n\n现在我应该验证树结构是否没有修改桌面配置文件。[probe-screen-mw6ippga-6]",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 2358,
+          "timing": {
+            "loadDuration": 936250,
+            "promptEvalCount": 401,
+            "promptEvalDuration": 924978000,
+            "evalCount": 52,
+            "evalDuration": 1427065000
+          },
+          "output": "- 第 1 步：读取配置文件。\n- 第 2 步：修改加载器，以便插入新行。\n\n现在我应该验证树结构是否没有修改桌面配置文件。[probe-screen-mw6ippga-4]"
+        },
+        {
+          "ms": 2363,
+          "timing": {
+            "loadDuration": 835500,
+            "promptEvalCount": 401,
+            "promptEvalDuration": 913365000,
+            "evalCount": 52,
+            "evalDuration": 1443878000
+          },
+          "output": "- 第 1 步：读取配置文件。\n- 第 2 步：修改加载器，以便插入新行。\n\n现在我应该验证树结构是否没有修改桌面配置文件。[probe-screen-mw6ippga-5]"
+        },
+        {
+          "ms": 2344,
+          "timing": {
+            "loadDuration": 1547334,
+            "promptEvalCount": 401,
+            "promptEvalDuration": 916140000,
+            "evalCount": 52,
+            "evalDuration": 1422106000
+          },
+          "output": "- 第 1 步：读取配置文件。\n- 第 2 步：修改加载器，以便插入新行。\n\n现在我应该验证树结构是否没有修改桌面配置文件。[probe-screen-mw6ippga-6]"
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "firstMs": 2956,
+      "medianMs": 2777,
+      "minMs": 2499,
+      "maxMs": 2956,
+      "runs": 3,
+      "cjkRatio": 0.54,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "失败原因是提供商名称为空。运行此命令来确认：\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n如果输出 `MODULE_NOT_FOUND`，则说明该包从未构建过。 [probe-screen-mw6ippga-9]",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 2956,
+          "timing": {
+            "loadDuration": 849167,
+            "promptEvalCount": 412,
+            "promptEvalDuration": 1101532000,
+            "evalCount": 68,
+            "evalDuration": 1847991000
+          },
+          "output": "失败原因是提供商名称为空。运行此命令来确认：\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n如果输出 `MODULE_NOT_FOUND`，则说明该包从未构建过。 [probe-screen-mw6ippga-7]"
+        },
+        {
+          "ms": 2777,
+          "timing": {
+            "loadDuration": 911208,
+            "promptEvalCount": 412,
+            "promptEvalDuration": 923709000,
+            "evalCount": 68,
+            "evalDuration": 1847116000
+          },
+          "output": "失败原因是提供商名称为空。运行此命令来确认：\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n如果输出 `MODULE_NOT_FOUND`，则说明该包从未构建过。 [probe-screen-mw6ippga-8]"
+        },
+        {
+          "ms": 2499,
+          "timing": {
+            "loadDuration": 861208,
+            "promptEvalCount": 412,
+            "promptEvalDuration": 934395000,
+            "evalCount": 68,
+            "evalDuration": 1556499000
+          },
+          "output": "失败原因是提供商名称为空。运行此命令来确认：\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n如果输出 `MODULE_NOT_FOUND`，则说明该包从未构建过。 [probe-screen-mw6ippga-9]"
+        }
+      ]
+    },
+    {
+      "id": "tail",
+      "firstMs": 1336,
+      "medianMs": 1336,
+      "minMs": 1332,
+      "maxMs": 1342,
+      "runs": 3,
+      "cjkRatio": 0.517,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "我个人认为最简洁的方法是重复使用现有的显示状态，这样行就不会 [probe-screen-mw6ippga-12] 了。",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 1336,
+          "timing": {
+            "loadDuration": 704167,
+            "promptEvalCount": 378,
+            "promptEvalDuration": 665542000,
+            "evalCount": 33,
+            "evalDuration": 660928000
+          },
+          "output": "我个人认为最简洁的方法是重复使用现有的显示状态，这样行就不会 [probe-screen-mw6ippga-10] 了。"
+        },
+        {
+          "ms": 1332,
+          "timing": {
+            "loadDuration": 645584,
+            "promptEvalCount": 378,
+            "promptEvalDuration": 655111000,
+            "evalCount": 33,
+            "evalDuration": 671274000
+          },
+          "output": "我个人认为最简洁的方法是重复使用现有的显示状态，这样行就不会 [probe-screen-mw6ippga-11] 了。"
+        },
+        {
+          "ms": 1342,
+          "timing": {
+            "loadDuration": 619875,
+            "promptEvalCount": 378,
+            "promptEvalDuration": 656641000,
+            "evalCount": 33,
+            "evalDuration": 681923000
+          },
+          "output": "我个人认为最简洁的方法是重复使用现有的显示状态，这样行就不会 [probe-screen-mw6ippga-12] 了。"
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "firstMs": 1675,
+      "medianMs": 1675,
+      "minMs": 1671,
+      "maxMs": 1913,
+      "runs": 3,
+      "cjkRatio": 0.529,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [
+        [
+          "profile"
+        ]
+      ],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "打开配置文件。然后修改加载器行。接下来重构树。之后检查桌面配置文件。如果失败，再阅读日志。切勿修改 session 文件。 [probe-screen-mw6ippga-15]",
+      "verdict": [
+        "疑似漏句（缺 profile）"
+      ],
+      "rows": [
+        {
+          "ms": 1675,
+          "timing": {
+            "loadDuration": 785166,
+            "promptEvalCount": 399,
+            "promptEvalDuration": 714909000,
+            "evalCount": 46,
+            "evalDuration": 955762000
+          },
+          "output": "打开配置文件。然后修改加载器行。接下来重构树。之后检查桌面配置文件。如果失败，再阅读日志。切勿修改 session 文件。 [probe-screen-mw6ippga-13]"
+        },
+        {
+          "ms": 1913,
+          "timing": {
+            "loadDuration": 993875,
+            "promptEvalCount": 399,
+            "promptEvalDuration": 708586000,
+            "evalCount": 46,
+            "evalDuration": 1199638000
+          },
+          "output": "打开配置文件。然后修改加载器行。接下来重构树。之后检查桌面配置文件。如果失败，再阅读日志。切勿修改 session 文件。 [probe-screen-mw6ippga-14]"
+        },
+        {
+          "ms": 1671,
+          "timing": {
+            "loadDuration": 719042,
+            "promptEvalCount": 399,
+            "promptEvalDuration": 708123000,
+            "evalCount": 46,
+            "evalDuration": 957269000
+          },
+          "output": "打开配置文件。然后修改加载器行。接下来重构树。之后检查桌面配置文件。如果失败，再阅读日志。切勿修改 session 文件。 [probe-screen-mw6ippga-15]"
+        }
+      ]
+    }
+  ]
+}

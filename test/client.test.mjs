@@ -31,6 +31,17 @@ const fakeReact = {
   useEffect: () => {},
   useMemo: (factory) => factory(),
   useCallback: (callback) => callback,
+  /* Our renderer is a class component on purpose (no hooks -> no dispatcher needed). */
+  Component: class Component {
+    constructor(props) {
+      this.props = props ?? {};
+    }
+    setState(patch) {
+      const next = typeof patch === 'function' ? patch(this.state ?? {}) : patch;
+      this.state = { ...(this.state ?? {}), ...next };
+    }
+    forceUpdate() {}
+  },
 };
 
 let captured;
@@ -98,7 +109,17 @@ captured.apply(ctx);
 await new Promise((resolve) => setTimeout(resolve, 300));
 
 assert.equal(registered.length, 1, `expected one registration, got ${registered.length}`);
-const shadow = registered[0].component;
+const ShadowComponent = registered[0].component;
+/**
+ * React mounts a class component by constructing it, running componentDidMount and
+ * then rendering — emulate that so the tests exercise the real render path.
+ */
+const shadow = (props) => {
+  const instance = new ShadowComponent(props);
+  instance.refreshIdentities?.();
+  instance.componentDidMount?.();
+  return instance.render();
+};
 assert.equal(registered[0].options.priority, -1, 'the shadow must win the cell by priority');
 
 /* ------------------------------------------------------- summary-first render */
@@ -329,7 +350,7 @@ function renderNode(blocks, status = 'settled') {
    translation arrived — the expanded body was Chinese, the summary stayed English. */
 {
   assert.equal(
-    /identities\.add\(`\$\{node\?\.key \?\? 'node'\}#\$\{index\}#sum`\)/.test(bundle),
+    /next\.add\(`\$\{this\.props\?\.node\?\.key \?\? 'node'\}#\$\{index\}#sum`\)/.test(bundle),
     true,
     'the subscription identity must include the #sum suffix used by the summary fetcher',
   );

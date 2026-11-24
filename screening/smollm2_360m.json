@@ -1,0 +1,308 @@
+{
+  "model": "smollm2:360m",
+  "runs": 3,
+  "timestamp": "2026-11-07T14:34:20.584Z",
+  "node": "v24.21.0",
+  "thinkParam": "accepted",
+  "warmupMs": 1360,
+  "aggregate": {
+    "count": 15,
+    "medianMs": 11931,
+    "minMs": 756,
+    "maxMs": 15511,
+    "verdict": "淘汰 >3s"
+  },
+  "samples": [
+    {
+      "id": "prose",
+      "firstMs": 784,
+      "medianMs": 784,
+      "minMs": 756,
+      "maxMs": 910,
+      "runs": 3,
+      "cjkRatio": 0.008,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "原文: The user wants the reasoning text translated into Chinese while streaming. Let me check the slot registry first. I need to shadow the assistant-step entry at a lower priority so the built-in renderer can be wrapped. The session log must stay untouched. [probe-screen-mw6i89ig-3]",
+      "verdict": [
+        "中文占比偏低 1%"
+      ],
+      "rows": [
+        {
+          "ms": 784,
+          "timing": {
+            "loadDuration": 942042,
+            "promptEvalCount": 663,
+            "promptEvalDuration": 33980000,
+            "evalCount": 72,
+            "evalDuration": 742189000
+          },
+          "output": "原文: The user wants the reasoning text translated into Chinese while streaming. Let me check the slot registry first. I need to shadow the assistant-step entry at a lower priority so the built-in renderer can be wrapped. The session log must stay untouched. [probe-screen-mw6i89ig-1]"
+        },
+        {
+          "ms": 910,
+          "timing": {
+            "loadDuration": 1020792,
+            "promptEvalCount": 663,
+            "promptEvalDuration": 107604000,
+            "evalCount": 72,
+            "evalDuration": 795521000
+          },
+          "output": "原文: The user wants the reasoning text translated into Chinese while streaming. Let me check the slot registry first. I need to shadow the assistant-step entry at a lower priority so the built-in renderer can be wrapped. The session log must stay untouched. [probe-screen-mw6i89ig-2]"
+        },
+        {
+          "ms": 756,
+          "timing": {
+            "loadDuration": 814292,
+            "promptEvalCount": 663,
+            "promptEvalDuration": 14288000,
+            "evalCount": 72,
+            "evalDuration": 735910000
+          },
+          "output": "原文: The user wants the reasoning text translated into Chinese while streaming. Let me check the slot registry first. I need to shadow the assistant-step entry at a lower priority so the built-in renderer can be wrapped. The session log must stay untouched. [probe-screen-mw6i89ig-3]"
+        }
+      ]
+    },
+    {
+      "id": "markdown",
+      "firstMs": 12852,
+      "medianMs": 12852,
+      "minMs": 12099,
+      "maxMs": 15511,
+      "runs": 3,
+      "cjkRatio": 0.276,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置",
+      "verdict": [
+        "中文占比偏低 28%"
+      ],
+      "rows": [
+        {
+          "ms": 12852,
+          "timing": {
+            "loadDuration": 905750,
+            "promptEvalCount": 654,
+            "promptEvalDuration": 122356000,
+            "evalCount": 1024,
+            "evalDuration": 12723322000
+          },
+          "output": "原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置"
+        },
+        {
+          "ms": 12099,
+          "timing": {
+            "loadDuration": 976542,
+            "promptEvalCount": 654,
+            "promptEvalDuration": 16175999,
+            "evalCount": 1024,
+            "evalDuration": 12068665000
+          },
+          "output": "原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置"
+        },
+        {
+          "ms": 15511,
+          "timing": {
+            "loadDuration": 669833,
+            "promptEvalCount": 654,
+            "promptEvalDuration": 12669000,
+            "evalCount": 1024,
+            "evalDuration": 15480172000
+          },
+          "output": "原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置文件后，将新的 row 添加到配置文件中。\n原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n\n译文: - 第 1 步：读取配置文件\n- 第 2 步：检查配置"
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "firstMs": 1649,
+      "medianMs": 1649,
+      "minMs": 1329,
+      "maxMs": 1680,
+      "runs": 3,
+      "cjkRatio": 0,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "The failure comes from an empty provider name. Run this to confirm:\n\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n\nIf that prints MODULE_NOT_FOUND, the bundle was never built.\n\n[probe-screen-mw6i89ig-9]",
+      "verdict": [
+        "中文占比偏低 0%"
+      ],
+      "rows": [
+        {
+          "ms": 1649,
+          "timing": {
+            "loadDuration": 815708,
+            "promptEvalCount": 666,
+            "promptEvalDuration": 60462000,
+            "evalCount": 76,
+            "evalDuration": 1562157000
+          },
+          "output": "The failure comes from an empty provider name. Run this to confirm:\n\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n\nIf that prints MODULE_NOT_FOUND, the bundle was never built.\n\n[probe-screen-mw6i89ig-7]"
+        },
+        {
+          "ms": 1680,
+          "timing": {
+            "loadDuration": 1044500,
+            "promptEvalCount": 666,
+            "promptEvalDuration": 35259000,
+            "evalCount": 76,
+            "evalDuration": 1639258000
+          },
+          "output": "The failure comes from an empty provider name. Run this to confirm:\n\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n\nIf that prints MODULE_NOT_FOUND, the bundle was never built.\n\n[probe-screen-mw6i89ig-8]"
+        },
+        {
+          "ms": 1329,
+          "timing": {
+            "loadDuration": 1201208,
+            "promptEvalCount": 666,
+            "promptEvalDuration": 21222000,
+            "evalCount": 76,
+            "evalDuration": 1292176000
+          },
+          "output": "The failure comes from an empty provider name. Run this to confirm:\n\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n\nIf that prints MODULE_NOT_FOUND, the bundle was never built.\n\n[probe-screen-mw6i89ig-9]"
+        }
+      ]
+    },
+    {
+      "id": "tail",
+      "firstMs": 12275,
+      "medianMs": 11931,
+      "minMs": 11875,
+      "maxMs": 12275,
+      "runs": 3,
+      "cjkRatio": 0.293,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件",
+      "verdict": [
+        "中文占比偏低 29%"
+      ],
+      "rows": [
+        {
+          "ms": 12275,
+          "timing": {
+            "loadDuration": 666917,
+            "promptEvalCount": 631,
+            "promptEvalDuration": 24086000,
+            "evalCount": 1024,
+            "evalDuration": 12245932000
+          },
+          "output": "原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件"
+        },
+        {
+          "ms": 11875,
+          "timing": {
+            "loadDuration": 830375,
+            "promptEvalCount": 631,
+            "promptEvalDuration": 16553000,
+            "evalCount": 1024,
+            "evalDuration": 11845589000
+          },
+          "output": "原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件"
+        },
+        {
+          "ms": 11931,
+          "timing": {
+            "loadDuration": 739583,
+            "promptEvalCount": 631,
+            "promptEvalDuration": 25254000,
+            "evalCount": 1024,
+            "evalDuration": 11879559000
+          },
+          "output": "原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件\n\n原文: - Step 1: read the config file\n译文: - 第 1 步：读取配置文件"
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "firstMs": 13333,
+      "medianMs": 12634,
+      "minMs": 12287,
+      "maxMs": 13333,
+      "runs": 3,
+      "cjkRatio": 0.238,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [
+        [
+          "loader",
+          "加载"
+        ],
+        [
+          "tree",
+          "树"
+        ],
+        [
+          "profile"
+        ],
+        [
+          "log",
+          "日志"
+        ],
+        [
+          "session",
+          "会话"
+        ]
+      ],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "原文:\n- Step 1: read the config file\n- 第 1 步：读取配置文件\n- 原文:\n- - Step 2: read the config file\n- 第 2 步：读取配置文件\n- 原文:\n- - Step 3: read the config file\n- 第 3 步：读取配置文件\n- 原文:\n- - Step 4: read the config file\n- 第 4 步：读取配置文件\n- 原文:\n- - Step 5: read the config file\n- 第 5 步：读取配置文件\n- 原文:\n- - Step 6: read the config file\n- 第 6 步：读取配置文件\n- 原文:\n- - Step 7: read the config file\n- 第 7 步：读取配置文件\n- 原文:\n- - Step 8: read the config file\n- 第 8 步：读取配置文件\n- 原文:\n- - Step 9: read the config file\n- 第 9 步：读取配置文件\n- 原文:\n- - Step 10: read the config file\n- 第 10 步：读取配置文件\n- 原文:\n- - Step 11: read the config file\n- 第 11 步：读取配置文件\n- 原文:\n- - Step 12: read the config file\n- 第 12 步：读取配置文件\n- 原文:\n- - Step 13: read the config file\n- 第 13 步：读取配置文件\n- 原文:\n- - Step 14: read the config file\n- 第 14 步：读取配置文件\n- 原文:\n- - Step 15: read the config file\n- 第 15 步：读取配置文件\n- 原文:\n- - Step 16: read the config file\n- 第 16 步：读取配置文件\n- 原文:\n- - Step 17: read the config file\n- 第 17 步：读取配置文件\n- 原文:\n- - Step 18: read the config file\n- 第 18 步：读取配置文件\n- 原文:\n- - Step 19: read the config file\n- 第 19 步：读取配置文件\n- 原文:\n- - Step 20: read the config file\n- 第 20 步：读取配置文件\n- 原文:\n- - Step 21: read the config file\n- 第 21 步：读取配置文件\n- 原文:\n- - Step 22: read the config file\n- 第 22 步：读取配置文件\n- 原文:\n- - Step 23: read the config file\n- 第 23 步：读取配置文件\n- 原文:\n- - Step 24: read the config file\n- 第 24 步：读取配置文件\n- 原文:\n- - Step 25: read the config file\n- 第 25 步：读取配置文件\n- 原文:\n- - Step 26: read the config file\n- 第 26 步：读取配置文件\n- 原文:\n- - Step 27: read the config file\n- 第 27 步：",
+      "verdict": [
+        "中文占比偏低 24%",
+        "疑似漏句（缺 loader/tree/profile/log/session）"
+      ],
+      "rows": [
+        {
+          "ms": 13333,
+          "timing": {
+            "loadDuration": 720875,
+            "promptEvalCount": 651,
+            "promptEvalDuration": 27671000,
+            "evalCount": 1024,
+            "evalDuration": 13291258000
+          },
+          "output": "原文:\n- Step 1: read the config file\n- 第 1 步：读取配置文件\n- 原文:\n- - Step 2: read the config file\n- 第 2 步：读取配置文件\n- 原文:\n- - Step 3: read the config file\n- 第 3 步：读取配置文件\n- 原文:\n- - Step 4: read the config file\n- 第 4 步：读取配置文件\n- 原文:\n- - Step 5: read the config file\n- 第 5 步：读取配置文件\n- 原文:\n- - Step 6: read the config file\n- 第 6 步：读取配置文件\n- 原文:\n- - Step 7: read the config file\n- 第 7 步：读取配置文件\n- 原文:\n- - Step 8: read the config file\n- 第 8 步：读取配置文件\n- 原文:\n- - Step 9: read the config file\n- 第 9 步：读取配置文件\n- 原文:\n- - Step 10: read the config file\n- 第 10 步：读取配置文件\n- 原文:\n- - Step 11: read the config file\n- 第 11 步：读取配置文件\n- 原文:\n- - Step 12: read the config file\n- 第 12 步：读取配置文件\n- 原文:\n- - Step 13: read the config file\n- 第 13 步：读取配置文件\n- 原文:\n- - Step 14: read the config file\n- 第 14 步：读取配置文件\n- 原文:\n- - Step 15: read the config file\n- 第 15 步：读取配置文件\n- 原文:\n- - Step 16: read the config file\n- 第 16 步：读取配置文件\n- 原文:\n- - Step 17: read the config file\n- 第 17 步：读取配置文件\n- 原文:\n- - Step 18: read the config file\n- 第 18 步：读取配置文件\n- 原文:\n- - Step 19: read the config file\n- 第 19 步：读取配置文件\n- 原文:\n- - Step 20: read the config file\n- 第 20 步：读取配置文件\n- 原文:\n- - Step 21: read the config file\n- 第 21 步：读取配置文件\n- 原文:\n- - Step 22: read the config file\n- 第 22 步：读取配置文件\n- 原文:\n- - Step 23: read the config file\n- 第 23 步：读取配置文件\n- 原文:\n- - Step 24: read the config file\n- 第 24 步：读取配置文件\n- 原文:\n- - Step 25: read the config file\n- 第 25 步：读取配置文件\n- 原文:\n- - Step 26: read the config file\n- 第 26 步：读取配置文件\n- 原文:\n- - Step 27: read the config file\n- 第 27 步："
+        },
+        {
+          "ms": 12634,
+          "timing": {
+            "loadDuration": 756000,
+            "promptEvalCount": 651,
+            "promptEvalDuration": 15536000,
+            "evalCount": 1024,
+            "evalDuration": 12605453000
+          },
+          "output": "原文:\n- Step 1: read the config file\n- 第 1 步：读取配置文件\n- 原文:\n- - Step 2: read the config file\n- 第 2 步：读取配置文件\n- 原文:\n- - Step 3: read the config file\n- 第 3 步：读取配置文件\n- 原文:\n- - Step 4: read the config file\n- 第 4 步：读取配置文件\n- 原文:\n- - Step 5: read the config file\n- 第 5 步：读取配置文件\n- 原文:\n- - Step 6: read the config file\n- 第 6 步：读取配置文件\n- 原文:\n- - Step 7: read the config file\n- 第 7 步：读取配置文件\n- 原文:\n- - Step 8: read the config file\n- 第 8 步：读取配置文件\n- 原文:\n- - Step 9: read the config file\n- 第 9 步：读取配置文件\n- 原文:\n- - Step 10: read the config file\n- 第 10 步：读取配置文件\n- 原文:\n- - Step 11: read the config file\n- 第 11 步：读取配置文件\n- 原文:\n- - Step 12: read the config file\n- 第 12 步：读取配置文件\n- 原文:\n- - Step 13: read the config file\n- 第 13 步：读取配置文件\n- 原文:\n- - Step 14: read the config file\n- 第 14 步：读取配置文件\n- 原文:\n- - Step 15: read the config file\n- 第 15 步：读取配置文件\n- 原文:\n- - Step 16: read the config file\n- 第 16 步：读取配置文件\n- 原文:\n- - Step 17: read the config file\n- 第 17 步：读取配置文件\n- 原文:\n- - Step 18: read the config file\n- 第 18 步：读取配置文件\n- 原文:\n- - Step 19: read the config file\n- 第 19 步：读取配置文件\n- 原文:\n- - Step 20: read the config file\n- 第 20 步：读取配置文件\n- 原文:\n- - Step 21: read the config file\n- 第 21 步：读取配置文件\n- 原文:\n- - Step 22: read the config file\n- 第 22 步：读取配置文件\n- 原文:\n- - Step 23: read the config file\n- 第 23 步：读取配置文件\n- 原文:\n- - Step 24: read the config file\n- 第 24 步：读取配置文件\n- 原文:\n- - Step 25: read the config file\n- 第 25 步：读取配置文件\n- 原文:\n- - Step 26: read the config file\n- 第 26 步：读取配置文件\n- 原文:\n- - Step 27: read the config file\n- 第 27 步："
+        },
+        {
+          "ms": 12287,
+          "timing": {
+            "loadDuration": 621792,
+            "promptEvalCount": 651,
+            "promptEvalDuration": 12767000,
+            "evalCount": 1024,
+            "evalDuration": 12260724000
+          },
+          "output": "原文:\n- Step 1: read the config file\n- 第 1 步：读取配置文件\n- 原文:\n- - Step 2: read the config file\n- 第 2 步：读取配置文件\n- 原文:\n- - Step 3: read the config file\n- 第 3 步：读取配置文件\n- 原文:\n- - Step 4: read the config file\n- 第 4 步：读取配置文件\n- 原文:\n- - Step 5: read the config file\n- 第 5 步：读取配置文件\n- 原文:\n- - Step 6: read the config file\n- 第 6 步：读取配置文件\n- 原文:\n- - Step 7: read the config file\n- 第 7 步：读取配置文件\n- 原文:\n- - Step 8: read the config file\n- 第 8 步：读取配置文件\n- 原文:\n- - Step 9: read the config file\n- 第 9 步：读取配置文件\n- 原文:\n- - Step 10: read the config file\n- 第 10 步：读取配置文件\n- 原文:\n- - Step 11: read the config file\n- 第 11 步：读取配置文件\n- 原文:\n- - Step 12: read the config file\n- 第 12 步：读取配置文件\n- 原文:\n- - Step 13: read the config file\n- 第 13 步：读取配置文件\n- 原文:\n- - Step 14: read the config file\n- 第 14 步：读取配置文件\n- 原文:\n- - Step 15: read the config file\n- 第 15 步：读取配置文件\n- 原文:\n- - Step 16: read the config file\n- 第 16 步：读取配置文件\n- 原文:\n- - Step 17: read the config file\n- 第 17 步：读取配置文件\n- 原文:\n- - Step 18: read the config file\n- 第 18 步：读取配置文件\n- 原文:\n- - Step 19: read the config file\n- 第 19 步：读取配置文件\n- 原文:\n- - Step 20: read the config file\n- 第 20 步：读取配置文件\n- 原文:\n- - Step 21: read the config file\n- 第 21 步：读取配置文件\n- 原文:\n- - Step 22: read the config file\n- 第 22 步：读取配置文件\n- 原文:\n- - Step 23: read the config file\n- 第 23 步：读取配置文件\n- 原文:\n- - Step 24: read the config file\n- 第 24 步：读取配置文件\n- 原文:\n- - Step 25: read the config file\n- 第 25 步：读取配置文件\n- 原文:\n- - Step 26: read the config file\n- 第 26 步：读取配置文件\n- 原文:\n- - Step 27: read the config file\n- 第 27 步："
+        }
+      ]
+    }
+  ]
+}

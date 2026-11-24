@@ -83,4 +83,21 @@ assert.equal(isMarkerOnly('1.'), true);
 assert.equal(isMarkerOnly('prose here'), false);
 assert.equal(isMarkerOnly('第 1 步'), false);
 
+/* ------------------------ Chinese sentence boundaries ---------------------- */
+
+/* 2026-11-24 regression: only ASCII .!? ended a sentence, so a mostly-Chinese row with
+   an English clause became one giant unit (and short Chinese sentences were dropped
+   outright when accumulating). Both fed the "translated a little, swallowed a lot" bug. */
+{
+  const mixed = splitUnits('先检查配置。Then restart the host and confirm the plugin loads.');
+  assert.equal(mixed.complete.length, 2, JSON.stringify(mixed.complete));
+  assert.equal(mixed.complete[0], '先检查配置。', 'the Chinese sentence must be its own unit');
+  assert.equal(mixed.complete[1], 'Then restart the host and confirm the plugin loads.');
+
+  /* A short sentence that cannot stand alone must be merged, never dropped. */
+  const short = splitUnits('嗯。Then a longer sentence that is definitely long enough to stand alone.', { minLength: 8 });
+  const joined = short.complete.join(' ');
+  assert.equal(joined.includes('嗯。'), true, `short sentences must survive: ${JSON.stringify(short)}`);
+}
+
 console.log('text.test.mjs OK');

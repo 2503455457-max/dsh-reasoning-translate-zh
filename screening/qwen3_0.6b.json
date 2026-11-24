@@ -1,0 +1,291 @@
+{
+  "model": "qwen3:0.6b",
+  "runs": 3,
+  "timestamp": "2026-11-07T13:18:14.764Z",
+  "node": "v24.21.0",
+  "thinkParam": "accepted",
+  "warmupMs": 1614,
+  "aggregate": {
+    "count": 15,
+    "medianMs": 399,
+    "minMs": 193,
+    "maxMs": 524,
+    "verdict": "目标达标 <500ms"
+  },
+  "samples": [
+    {
+      "id": "prose",
+      "firstMs": 420,
+      "medianMs": 420,
+      "minMs": 369,
+      "maxMs": 524,
+      "runs": 3,
+      "cjkRatio": 0.295,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "- 第 1 步：检查 slot registry，先在较低优先级下设置 assistant-step 的映射，以便内置渲染器可被包裹。  \n- [probe-screen-mw6fiei4-3] /no_check",
+      "verdict": [
+        "中文占比偏低 29%"
+      ],
+      "rows": [
+        {
+          "ms": 420,
+          "timing": {
+            "loadDuration": 797167,
+            "promptEvalCount": 408,
+            "promptEvalDuration": 51796000,
+            "evalCount": 53,
+            "evalDuration": 360858000
+          },
+          "output": "- 第 1 步：检查槽注册表，先在较低优先级下设置助理步骤的映射，以便内置渲染器可被包裹。日志记录需保持不变。[probe-screen-mw6fiei4-1]"
+        },
+        {
+          "ms": 524,
+          "timing": {
+            "loadDuration": 845708,
+            "promptEvalCount": 408,
+            "promptEvalDuration": 203706000,
+            "evalCount": 46,
+            "evalDuration": 314551000
+          },
+          "output": "- 第 1 步：检查 slot registry，先在较低优先级下设置 assistant-step 的映射，以便内置渲染器可被包裹。  \n[probe-screen-mw6fiei4-2]"
+        },
+        {
+          "ms": 369,
+          "timing": {
+            "loadDuration": 1316834,
+            "promptEvalCount": 408,
+            "promptEvalDuration": 22602000,
+            "evalCount": 50,
+            "evalDuration": 339856000
+          },
+          "output": "- 第 1 步：检查 slot registry，先在较低优先级下设置 assistant-step 的映射，以便内置渲染器可被包裹。  \n- [probe-screen-mw6fiei4-3] /no_check"
+        }
+      ]
+    },
+    {
+      "id": "markdown",
+      "firstMs": 434,
+      "medianMs": 236,
+      "minMs": 235,
+      "maxMs": 434,
+      "runs": 3,
+      "cjkRatio": 0.69,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "- 第 1 步：读取配置文件。  \n- 第 2 步：修改加载器，使新行插入。",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 434,
+          "timing": {
+            "loadDuration": 691208,
+            "promptEvalCount": 399,
+            "promptEvalDuration": 229403000,
+            "evalCount": 30,
+            "evalDuration": 200514000
+          },
+          "output": "- 第 1 步：读取配置文件。  \n- 第 2 步：修改加载器，使新行插入。"
+        },
+        {
+          "ms": 235,
+          "timing": {
+            "loadDuration": 902500,
+            "promptEvalCount": 399,
+            "promptEvalDuration": 19019000,
+            "evalCount": 30,
+            "evalDuration": 209866000
+          },
+          "output": "- 第 1 步：读取配置文件。  \n- 第 2 步：修改加载器，使新行插入。"
+        },
+        {
+          "ms": 236,
+          "timing": {
+            "loadDuration": 922292,
+            "promptEvalCount": 399,
+            "promptEvalDuration": 20508000,
+            "evalCount": 30,
+            "evalDuration": 205625000
+          },
+          "output": "- 第 1 步：读取配置文件。  \n- 第 2 步：修改加载器，使新行插入。"
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "firstMs": 497,
+      "medianMs": 467,
+      "minMs": 440,
+      "maxMs": 497,
+      "runs": 3,
+      "cjkRatio": 0.483,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "- 错误来自空的插件名称。运行以下命令以确认：\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n如果输出 `MODULE_NOT_FOUND`，则打包失败。[probe-screen-mw6fiei4-9]",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 497,
+          "timing": {
+            "loadDuration": 646833,
+            "promptEvalCount": 408,
+            "promptEvalDuration": 45221000,
+            "evalCount": 64,
+            "evalDuration": 446360000
+          },
+          "output": "- 错误来自空的插件名称。运行以下命令以确认：\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n如果输出 `MODULE_NOT_FOUND`，则打包失败。[probe-screen-mw6fiei4-7]"
+        },
+        {
+          "ms": 440,
+          "timing": {
+            "loadDuration": 828791,
+            "promptEvalCount": 408,
+            "promptEvalDuration": 20149000,
+            "evalCount": 64,
+            "evalDuration": 414453000
+          },
+          "output": "- 错误来自空的插件名称。运行以下命令以确认：\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n如果输出 `MODULE_NOT_FOUND`，则打包失败。[probe-screen-mw6fiei4-8]"
+        },
+        {
+          "ms": 467,
+          "timing": {
+            "loadDuration": 794000,
+            "promptEvalCount": 408,
+            "promptEvalDuration": 19509000,
+            "evalCount": 64,
+            "evalDuration": 441534000
+          },
+          "output": "- 错误来自空的插件名称。运行以下命令以确认：\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n如果输出 `MODULE_NOT_FOUND`，则打包失败。[probe-screen-mw6fiei4-9]"
+        }
+      ]
+    },
+    {
+      "id": "tail",
+      "firstMs": 193,
+      "medianMs": 196,
+      "minMs": 193,
+      "maxMs": 211,
+      "runs": 3,
+      "cjkRatio": 0.263,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "- 重用现有披露状态，避免[probe-screen-mw6fiei4-12]",
+      "verdict": [
+        "中文占比偏低 26%"
+      ],
+      "rows": [
+        {
+          "ms": 193,
+          "timing": {
+            "loadDuration": 631958,
+            "promptEvalCount": 379,
+            "promptEvalDuration": 33363999,
+            "evalCount": 23,
+            "evalDuration": 155783000
+          },
+          "output": "- 重用现有披露状态，避免 [probe-screen-mw6fiei4-10]"
+        },
+        {
+          "ms": 196,
+          "timing": {
+            "loadDuration": 922333,
+            "promptEvalCount": 379,
+            "promptEvalDuration": 23739000,
+            "evalCount": 23,
+            "evalDuration": 166768000
+          },
+          "output": "- 重用现有披露状态，避免[probe-screen-mw6fiei4-11]"
+        },
+        {
+          "ms": 211,
+          "timing": {
+            "loadDuration": 1080667,
+            "promptEvalCount": 379,
+            "promptEvalDuration": 21349000,
+            "evalCount": 23,
+            "evalDuration": 184892000
+          },
+          "output": "- 重用现有披露状态，避免[probe-screen-mw6fiei4-12]"
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "firstMs": 359,
+      "medianMs": 399,
+      "minMs": 359,
+      "maxMs": 416,
+      "runs": 3,
+      "cjkRatio": 0.566,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [
+        [
+          "profile"
+        ]
+      ],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "打开配置文件。然后修改加载器行。接着重建树。检查桌面配置。如果失败，再次读取日志。不要修改会话文件。[probe-screen-mw6fiei4-15]",
+      "verdict": [
+        "疑似漏句（缺 profile）"
+      ],
+      "rows": [
+        {
+          "ms": 359,
+          "timing": {
+            "loadDuration": 806750,
+            "promptEvalCount": 399,
+            "promptEvalDuration": 32616999,
+            "evalCount": 47,
+            "evalDuration": 320657000
+          },
+          "output": "打开配置文件。然后修改加载器行。接着重建树。检查桌面配置。如果失败，再次读取日志。不要修改会话文件。[probe-screen-mw6fiei4-13]"
+        },
+        {
+          "ms": 416,
+          "timing": {
+            "loadDuration": 979208,
+            "promptEvalCount": 399,
+            "promptEvalDuration": 19754000,
+            "evalCount": 47,
+            "evalDuration": 390002000
+          },
+          "output": "打开配置文件。然后修改加载器行。接着重建树。检查桌面配置。如果失败，再次读取日志。不要修改会话文件。[probe-screen-mw6fiei4-14]"
+        },
+        {
+          "ms": 399,
+          "timing": {
+            "loadDuration": 773833,
+            "promptEvalCount": 399,
+            "promptEvalDuration": 21640000,
+            "evalCount": 47,
+            "evalDuration": 371852000
+          },
+          "output": "打开配置文件。然后修改加载器行。接着重建树。检查桌面配置。如果失败，再次读取日志。不要修改会话文件。[probe-screen-mw6fiei4-15]"
+        }
+      ]
+    }
+  ]
+}

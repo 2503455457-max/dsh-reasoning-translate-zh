@@ -1,0 +1,291 @@
+{
+  "model": "smollm2:1.7b",
+  "runs": 3,
+  "timestamp": "2026-11-07T13:18:04.856Z",
+  "node": "v24.21.0",
+  "thinkParam": "accepted",
+  "warmupMs": 9970,
+  "aggregate": {
+    "count": 15,
+    "medianMs": 2427,
+    "minMs": 1176,
+    "maxMs": 33306,
+    "verdict": "偏慢 >1.5s"
+  },
+  "samples": [
+    {
+      "id": "prose",
+      "firstMs": 33306,
+      "medianMs": 23030,
+      "minMs": 19467,
+      "maxMs": 33306,
+      "runs": 3,
+      "cjkRatio": 0.229,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "- 第 1 步：读取配置文件\n- 第 2 步：读取 session log\n- 第 3 步：读取 slot registry\n- 第 4 步：读取 assistant-step entry\n- 第 5 步：读取 built-in renderer\n- 第 6 步：读取 stream\n- 第 7 步：读取 renderer\n- 第 8 步：读取 session log\n- 第 9 步：读取 built-in renderer\n- 第 10 步：读取 stream\n- 第 11 步：读取 renderer\n- 第 12 步：读取 session log\n- 第 13 步：读取 built-in renderer\n- 第 14 步：读取 stream\n- 第 15 步：读取 renderer\n- 第 16 步：读取 session log\n- 第 17 步：读取 built-in renderer\n- 第 18 步：读取 stream\n- 第 19 步：读取 renderer\n- 第 20 步：读取 session log\n- 第 21 步：读取 built-in renderer\n- 第 22 步：读取 stream\n- 第 23 步：读取 renderer\n- 第 24 步：读取 session log\n- 第 25 步：读取 built-in renderer\n- 第 26 步：读取 stream\n- 第 27 步：读取 renderer\n- 第 28 步：读取 session log\n- 第 29 步：读取 built-in renderer\n- 第 30 步：读取 stream\n- 第 31 步：读取 renderer\n- 第 32 步：读取 session log\n- 第 33 步：读取 built-in renderer\n- 第 34 步：读取 stream\n- 第 35 步：读取 renderer\n- 第 36 步：读取 session log\n- 第 37 步：读取 built-in renderer\n- 第 38 步：读取 stream\n- 第 39 步：读取 renderer\n- 第 40 步：读取 session log\n- 第 41 步：读取 built-in renderer\n- 第 42 步：读取 stream\n- 第 43 步：读取 renderer\n- 第 44 步：读取 session log\n- 第 45 步：读取 built-in renderer\n- 第 46 步：读取 stream\n- 第 47 步：读取 renderer\n- 第 48 步：读取 session log\n- 第 49 步：读取 built-in renderer\n- 第 50 步：读取 stream\n- 第 51 步：读取 renderer\n- 第 52 步：读取 session log\n- 第 53 步：读取 built-in renderer\n- 第 54 步：读取 stream\n- 第 55 步：读取 renderer\n- 第 56 步：读取 session log\n- 第 57 步：读取 built-in renderer\n- 第 58 步：读取 stream\n- 第 59 步：读取",
+      "verdict": [
+        "中文占比偏低 23%"
+      ],
+      "rows": [
+        {
+          "ms": 33306,
+          "timing": {
+            "loadDuration": 765333,
+            "promptEvalCount": 661,
+            "promptEvalDuration": 266255000,
+            "evalCount": 1024,
+            "evalDuration": 33028124000
+          },
+          "output": "- 第 1 步：读取配置文件\n- 第 2 步：读取 session log\n- 第 3 步：读取 built-in renderer\n- 第 4 步：读取 slot registry\n- 第 5 步：读取 assistant-step entry\n- 第 6 步：读取 renderer entry\n- 第 7 步：读取 session log\n- 第 8 步：读取 built-in renderer\n- 第 9 步：读取 slot registry\n- 第 10 步：读取 assistant-step entry\n- 第 11 步：读取 renderer entry\n- 第 12 步：读取 session log\n- 第 13 步：读取 built-in renderer\n- 第 14 步：读取 slot registry\n- 第 15 步：读取 assistant-step entry\n- 第 16 步：读取 renderer entry\n- 第 17 步：读取 session log\n- 第 18 步：读取 built-in renderer\n- 第 19 步：读取 slot registry\n- 第 20 步：读取 assistant-step entry\n- 第 21 步：读取 renderer entry\n- 第 22 步：读取 session log\n- 第 23 步：读取 built-in renderer\n- 第 24 步：读取 slot registry\n- 第 25 步：读取 assistant-step entry\n- 第 26 步：读取 renderer entry\n- 第 27 步：读取 session log\n- 第 28 步：读取 built-in renderer\n- 第 29 步：读取 slot registry\n- 第 30 步：读取 assistant-step entry\n- 第 31 步：读取 renderer entry\n- 第 32 步：读取 session log\n- 第 33 步：读取 built-in renderer\n- 第 34 步：读取 slot registry\n- 第 35 步：读取 assistant-step entry\n- 第 36 步：读取 renderer entry\n- 第 37 步：读取 session log\n- 第 38 步：读取 built-in renderer\n- 第 39 步：读取 slot registry\n- 第 40 步：读取 assistant-step entry\n- 第 41 步：读取 renderer entry\n- 第 42 步：读取 session log\n- 第 43 步：读取 built-in renderer\n- 第 44 步：读取 slot registry\n- 第 45 步：读取 assistant-step entry\n- 第 46 步：读取 renderer entry\n- 第 47 步：读取 session log\n- 第 48 步：读取 built-in renderer\n- 第 49 步：读取 slot registry\n- 第 50 步：读取 assistant-step entry\n- 第 51 步：读取 renderer entry\n- 第 52 步：读取 session log\n- 第 53 步：读取 built-in renderer\n- 第 54 步：读取 slot registry\n- 第 55 步：读取 assistant-step entry\n- 第 56 步：读取 renderer entry\n- 第 57 步："
+        },
+        {
+          "ms": 23030,
+          "timing": {
+            "loadDuration": 695917,
+            "promptEvalCount": 661,
+            "promptEvalDuration": 48343000,
+            "evalCount": 1024,
+            "evalDuration": 22912902000
+          },
+          "output": "- 第 1 步：读取配置文件\n- 第 2 步：读取 session log\n- 第 3 步：读取 slot registry\n- 第 4 步：读取 assistant-step entry\n- 第 5 步：读取 built-in renderer\n- 第 6 步：读取 stream\n- 第 7 步：读取 renderer\n- 第 8 步：读取 session log\n- 第 9 步：读取 built-in renderer\n- 第 10 步：读取 stream\n- 第 11 步：读取 renderer\n- 第 12 步：读取 session log\n- 第 13 步：读取 built-in renderer\n- 第 14 步：读取 stream\n- 第 15 步：读取 renderer\n- 第 16 步：读取 session log\n- 第 17 步：读取 built-in renderer\n- 第 18 步：读取 stream\n- 第 19 步：读取 renderer\n- 第 20 步：读取 session log\n- 第 21 步：读取 built-in renderer\n- 第 22 步：读取 stream\n- 第 23 步：读取 renderer\n- 第 24 步：读取 session log\n- 第 25 步：读取 built-in renderer\n- 第 26 步：读取 stream\n- 第 27 步：读取 renderer\n- 第 28 步：读取 session log\n- 第 29 步：读取 built-in renderer\n- 第 30 步：读取 stream\n- 第 31 步：读取 renderer\n- 第 32 步：读取 session log\n- 第 33 步：读取 built-in renderer\n- 第 34 步：读取 stream\n- 第 35 步：读取 renderer\n- 第 36 步：读取 session log\n- 第 37 步：读取 built-in renderer\n- 第 38 步：读取 stream\n- 第 39 步：读取 renderer\n- 第 40 步：读取 session log\n- 第 41 步：读取 built-in renderer\n- 第 42 步：读取 stream\n- 第 43 步：读取 renderer\n- 第 44 步：读取 session log\n- 第 45 步：读取 built-in renderer\n- 第 46 步：读取 stream\n- 第 47 步：读取 renderer\n- 第 48 步：读取 session log\n- 第 49 步：读取 built-in renderer\n- 第 50 步：读取 stream\n- 第 51 步：读取 renderer\n- 第 52 步：读取 session log\n- 第 53 步：读取 built-in renderer\n- 第 54 步：读取 stream\n- 第 55 步：读取 renderer\n- 第 56 步：读取 session log\n- 第 57 步：读取 built-in renderer\n- 第 58 步：读取 stream\n- 第 59 步：读取"
+        },
+        {
+          "ms": 19467,
+          "timing": {
+            "loadDuration": 679625,
+            "promptEvalCount": 661,
+            "promptEvalDuration": 23560000,
+            "evalCount": 1024,
+            "evalDuration": 19371822000
+          },
+          "output": "- 第 1 步：读取配置文件\n- 第 2 步：读取 session log\n- 第 3 步：读取 slot registry\n- 第 4 步：读取 assistant-step entry\n- 第 5 步：读取 built-in renderer\n- 第 6 步：读取 stream\n- 第 7 步：读取 renderer\n- 第 8 步：读取 session log\n- 第 9 步：读取 built-in renderer\n- 第 10 步：读取 stream\n- 第 11 步：读取 renderer\n- 第 12 步：读取 session log\n- 第 13 步：读取 built-in renderer\n- 第 14 步：读取 stream\n- 第 15 步：读取 renderer\n- 第 16 步：读取 session log\n- 第 17 步：读取 built-in renderer\n- 第 18 步：读取 stream\n- 第 19 步：读取 renderer\n- 第 20 步：读取 session log\n- 第 21 步：读取 built-in renderer\n- 第 22 步：读取 stream\n- 第 23 步：读取 renderer\n- 第 24 步：读取 session log\n- 第 25 步：读取 built-in renderer\n- 第 26 步：读取 stream\n- 第 27 步：读取 renderer\n- 第 28 步：读取 session log\n- 第 29 步：读取 built-in renderer\n- 第 30 步：读取 stream\n- 第 31 步：读取 renderer\n- 第 32 步：读取 session log\n- 第 33 步：读取 built-in renderer\n- 第 34 步：读取 stream\n- 第 35 步：读取 renderer\n- 第 36 步：读取 session log\n- 第 37 步：读取 built-in renderer\n- 第 38 步：读取 stream\n- 第 39 步：读取 renderer\n- 第 40 步：读取 session log\n- 第 41 步：读取 built-in renderer\n- 第 42 步：读取 stream\n- 第 43 步：读取 renderer\n- 第 44 步：读取 session log\n- 第 45 步：读取 built-in renderer\n- 第 46 步：读取 stream\n- 第 47 步：读取 renderer\n- 第 48 步：读取 session log\n- 第 49 步：读取 built-in renderer\n- 第 50 步：读取 stream\n- 第 51 步：读取 renderer\n- 第 52 步：读取 session log\n- 第 53 步：读取 built-in renderer\n- 第 54 步：读取 stream\n- 第 55 步：读取 renderer\n- 第 56 步：读取 session log\n- 第 57 步：读取 built-in renderer\n- 第 58 步：读取 stream\n- 第 59 步：读取"
+        }
+      ]
+    },
+    {
+      "id": "markdown",
+      "firstMs": 2172,
+      "medianMs": 2115,
+      "minMs": 2078,
+      "maxMs": 2172,
+      "runs": 3,
+      "cjkRatio": 0.551,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "- 第 1 步：读取配置文件\n- 第 2 步：修改加载器，使新行被插入。\n\n现在，请检查屏幕树重新构建是否不与电脑屏幕相关。 [probe-screen-mw6fi6uw-6]",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 2172,
+          "timing": {
+            "loadDuration": 647708,
+            "promptEvalCount": 652,
+            "promptEvalDuration": 86709000,
+            "evalCount": 112,
+            "evalDuration": 2012071000
+          },
+          "output": "- 第 1 步：读取配置文件\n- 第 2 步：修改加载器，使新行被插入。\n\n现在，请检查屏幕树重新构建是否不与电脑屏幕相关。 [probe-screen-mw6fi6uw-4]"
+        },
+        {
+          "ms": 2078,
+          "timing": {
+            "loadDuration": 564583,
+            "promptEvalCount": 652,
+            "promptEvalDuration": 26421000,
+            "evalCount": 112,
+            "evalDuration": 2046792000
+          },
+          "output": "- 第 1 步：读取配置文件\n- 第 2 步：修改加载器，使新行被插入。\n\n现在，请检查屏幕树重新构建是否不与电脑屏幕相关。 [probe-screen-mw6fi6uw-5]"
+        },
+        {
+          "ms": 2115,
+          "timing": {
+            "loadDuration": 638000,
+            "promptEvalCount": 652,
+            "promptEvalDuration": 26769000,
+            "evalCount": 112,
+            "evalDuration": 2082283000
+          },
+          "output": "- 第 1 步：读取配置文件\n- 第 2 步：修改加载器，使新行被插入。\n\n现在，请检查屏幕树重新构建是否不与电脑屏幕相关。 [probe-screen-mw6fi6uw-6]"
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "firstMs": 2573,
+      "medianMs": 2427,
+      "minMs": 2393,
+      "maxMs": 2573,
+      "runs": 3,
+      "cjkRatio": 0.472,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "报告失败的原因是空的提供者名。请执行以下命令来验证：\n\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n\n如果此命令打印出 \"MODULE_NOT_FOUND\"，则说明插件没有被构建。 [probe-screen-mw6fi6uw-9]",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 2573,
+          "timing": {
+            "loadDuration": 671250,
+            "promptEvalCount": 664,
+            "promptEvalDuration": 118358000,
+            "evalCount": 132,
+            "evalDuration": 2449019000
+          },
+          "output": "报告失败的原因是空的提供者名。请执行以下命令来验证：\n\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n\n如果此命令打印出 \"MODULE_NOT_FOUND\"，则说明插件没有被构建。 [probe-screen-mw6fi6uw-7]"
+        },
+        {
+          "ms": 2427,
+          "timing": {
+            "loadDuration": 810375,
+            "promptEvalCount": 664,
+            "promptEvalDuration": 27797000,
+            "evalCount": 132,
+            "evalDuration": 2394691000
+          },
+          "output": "报告失败的原因是空的提供者名。请执行以下命令来验证：\n\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n\n如果此命令打印出 \"MODULE_NOT_FOUND\"，则说明插件没有被构建。 [probe-screen-mw6fi6uw-8]"
+        },
+        {
+          "ms": 2393,
+          "timing": {
+            "loadDuration": 678917,
+            "promptEvalCount": 664,
+            "promptEvalDuration": 25112000,
+            "evalCount": 132,
+            "evalDuration": 2362881000
+          },
+          "output": "报告失败的原因是空的提供者名。请执行以下命令来验证：\n\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n\n如果此命令打印出 \"MODULE_NOT_FOUND\"，则说明插件没有被构建。 [probe-screen-mw6fi6uw-9]"
+        }
+      ]
+    },
+    {
+      "id": "tail",
+      "firstMs": 1247,
+      "medianMs": 1221,
+      "minMs": 1176,
+      "maxMs": 1247,
+      "runs": 3,
+      "cjkRatio": 0.482,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "我认为最紧密地地方是重用现有的显示状态，这样一来，这行不会 [probe-screen-mw6fi6uw-12] 。",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 1247,
+          "timing": {
+            "loadDuration": 561250,
+            "promptEvalCount": 629,
+            "promptEvalDuration": 80146000,
+            "evalCount": 64,
+            "evalDuration": 1162207000
+          },
+          "output": "我认为最紧密地地方是重用现有的显示状态，这样一来，这行不会 [probe-screen-mw6fi6uw-10] 。"
+        },
+        {
+          "ms": 1176,
+          "timing": {
+            "loadDuration": 680041,
+            "promptEvalCount": 629,
+            "promptEvalDuration": 26804000,
+            "evalCount": 62,
+            "evalDuration": 1145002000
+          },
+          "output": "我认为最紧密地地方是重用现有的显示状态，这样一来，这行不会 [probe-screen-mw6fi6uw-11]"
+        },
+        {
+          "ms": 1221,
+          "timing": {
+            "loadDuration": 580292,
+            "promptEvalCount": 629,
+            "promptEvalDuration": 30130000,
+            "evalCount": 64,
+            "evalDuration": 1186373000
+          },
+          "output": "我认为最紧密地地方是重用现有的显示状态，这样一来，这行不会 [probe-screen-mw6fi6uw-12] 。"
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "firstMs": 2639,
+      "medianMs": 2756,
+      "minMs": 2639,
+      "maxMs": 2782,
+      "runs": 3,
+      "cjkRatio": 0.729,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [
+        [
+          "profile"
+        ]
+      ],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "- 第 1 步：打开配置文件\n- 第 2 步：更新加载器行\n- 第 3 步：重新构建树\n- 第 4 步：检查安卓配置\n- 第 5 步：如果失败，读取日志\n- 第 6 步：不要修改会话文件",
+      "verdict": [
+        "疑似漏句（缺 profile）"
+      ],
+      "rows": [
+        {
+          "ms": 2639,
+          "timing": {
+            "loadDuration": 627458,
+            "promptEvalCount": 649,
+            "promptEvalDuration": 98409000,
+            "evalCount": 133,
+            "evalDuration": 2535363000
+          },
+          "output": "- 第 1 步：打开配置文件\n- 第 2 步：更新加载器行\n- 第 3 步：重新构建树\n- 第 4 步：检查安卓配置\n- 第 5 步：如果失败，读取日志\n- 第 6 步：不要修改会话文件"
+        },
+        {
+          "ms": 2782,
+          "timing": {
+            "loadDuration": 620041,
+            "promptEvalCount": 649,
+            "promptEvalDuration": 24954000,
+            "evalCount": 133,
+            "evalDuration": 2753133000
+          },
+          "output": "- 第 1 步：打开配置文件\n- 第 2 步：更新加载器行\n- 第 3 步：重新构建树\n- 第 4 步：检查安卓配置\n- 第 5 步：如果失败，读取日志\n- 第 6 步：不要修改会话文件"
+        },
+        {
+          "ms": 2756,
+          "timing": {
+            "loadDuration": 993125,
+            "promptEvalCount": 649,
+            "promptEvalDuration": 32384999,
+            "evalCount": 133,
+            "evalDuration": 2717896000
+          },
+          "output": "- 第 1 步：打开配置文件\n- 第 2 步：更新加载器行\n- 第 3 步：重新构建树\n- 第 4 步：检查安卓配置\n- 第 5 步：如果失败，读取日志\n- 第 6 步：不要修改会话文件"
+        }
+      ]
+    }
+  ]
+}

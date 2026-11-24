@@ -1,0 +1,289 @@
+{
+  "model": "qwen2.5:1.5b",
+  "runs": 3,
+  "timestamp": "2026-11-07T12:57:01.788Z",
+  "node": "v24.21.0",
+  "thinkParam": "accepted",
+  "warmupMs": 126,
+  "aggregate": {
+    "count": 15,
+    "medianMs": 508,
+    "minMs": 362,
+    "maxMs": 896,
+    "verdict": "可用 <1.5s"
+  },
+  "samples": [
+    {
+      "id": "prose",
+      "firstMs": 735,
+      "medianMs": 628,
+      "minMs": 628,
+      "maxMs": 735,
+      "runs": 3,
+      "cjkRatio": 0.768,
+      "missingIdentifiers": [
+        "slot registry"
+      ],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "用户希望将推理文本流式传输成中文。我先检查一下槽注册表。我需要在较低优先级下影射 assistant-step 的条目，以便内置渲染器可以被包裹。会话日志必须保持不变。",
+      "verdict": [
+        "丢失标识符 slot registry"
+      ],
+      "rows": [
+        {
+          "ms": 735,
+          "timing": {
+            "loadDuration": 1913000,
+            "promptEvalCount": 401,
+            "promptEvalDuration": 103601000,
+            "evalCount": 51,
+            "evalDuration": 623831000
+          },
+          "output": "用户希望将推理文本流式传输成中文。我先检查一下槽注册表。我需要在较低优先级下影射 assistant-step 的条目，以便内置渲染器可以被包裹。会话日志必须保持不变。"
+        },
+        {
+          "ms": 628,
+          "timing": {
+            "loadDuration": 1486708,
+            "promptEvalCount": 401,
+            "promptEvalDuration": 19886000,
+            "evalCount": 51,
+            "evalDuration": 602995000
+          },
+          "output": "用户希望将推理文本流式传输成中文。我先检查一下槽注册表。我需要在较低优先级下影射 assistant-step 的条目，以便内置渲染器可以被包裹。会话日志必须保持不变。"
+        },
+        {
+          "ms": 628,
+          "timing": {
+            "loadDuration": 1682959,
+            "promptEvalCount": 401,
+            "promptEvalDuration": 19455000,
+            "evalCount": 51,
+            "evalDuration": 602779000
+          },
+          "output": "用户希望将推理文本流式传输成中文。我先检查一下槽注册表。我需要在较低优先级下影射 assistant-step 的条目，以便内置渲染器可以被包裹。会话日志必须保持不变。"
+        }
+      ]
+    },
+    {
+      "id": "markdown",
+      "firstMs": 547,
+      "medianMs": 507,
+      "minMs": 500,
+      "maxMs": 547,
+      "runs": 3,
+      "cjkRatio": 0.792,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "- 第 1 步：读取配置文件。\n- 第 2 步：修改加载器，使新行插入。\n\n现在应该验证树不会影响桌面的用户设置。",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 547,
+          "timing": {
+            "loadDuration": 1632042,
+            "promptEvalCount": 392,
+            "promptEvalDuration": 70276000,
+            "evalCount": 40,
+            "evalDuration": 470635000
+          },
+          "output": "- 第 1 步：读取配置文件。\n- 第 2 步：修改加载器，使新行插入。\n\n现在应该验证树不会影响桌面的用户设置。"
+        },
+        {
+          "ms": 507,
+          "timing": {
+            "loadDuration": 1516250,
+            "promptEvalCount": 392,
+            "promptEvalDuration": 20618000,
+            "evalCount": 40,
+            "evalDuration": 479567000
+          },
+          "output": "- 第 1 步：读取配置文件。\n- 第 2 步：修改加载器，使新行插入。\n\n现在应该验证树不会影响桌面的用户设置。"
+        },
+        {
+          "ms": 500,
+          "timing": {
+            "loadDuration": 1535750,
+            "promptEvalCount": 392,
+            "promptEvalDuration": 19511000,
+            "evalCount": 40,
+            "evalDuration": 475149000
+          },
+          "output": "- 第 1 步：读取配置文件。\n- 第 2 步：修改加载器，使新行插入。\n\n现在应该验证树不会影响桌面的用户设置。"
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "firstMs": 896,
+      "medianMs": 813,
+      "minMs": 804,
+      "maxMs": 896,
+      "runs": 3,
+      "cjkRatio": 0.478,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "失败的原因是缺少提供者名称。运行以下命令以确认：\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n如果打印出 `MODULE_NOT_FOUND`，则 bundle 从未构建。[probe-screen-mw6er49o-9]",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 896,
+          "timing": {
+            "loadDuration": 1551833,
+            "promptEvalCount": 401,
+            "promptEvalDuration": 93206000,
+            "evalCount": 65,
+            "evalDuration": 795819000
+          },
+          "output": "失败的原因是缺少提供者名称。运行以下命令以确认：\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n如果打印出 `MODULE_NOT_FOUND`，则 bundle 从未构建。[probe-screen-mw6er49o-7]"
+        },
+        {
+          "ms": 804,
+          "timing": {
+            "loadDuration": 1531000,
+            "promptEvalCount": 401,
+            "promptEvalDuration": 22730000,
+            "evalCount": 65,
+            "evalDuration": 776014000
+          },
+          "output": "失败的原因是缺少提供者名称。运行以下命令以确认：\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n如果打印出 `MODULE_NOT_FOUND`，则 bundle 从未构建。[probe-screen-mw6er49o-8]"
+        },
+        {
+          "ms": 813,
+          "timing": {
+            "loadDuration": 1695625,
+            "promptEvalCount": 401,
+            "promptEvalDuration": 19611000,
+            "evalCount": 65,
+            "evalDuration": 786663000
+          },
+          "output": "失败的原因是缺少提供者名称。运行以下命令以确认：\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n如果打印出 `MODULE_NOT_FOUND`，则 bundle 从未构建。[probe-screen-mw6er49o-9]"
+        }
+      ]
+    },
+    {
+      "id": "tail",
+      "firstMs": 412,
+      "medianMs": 372,
+      "minMs": 362,
+      "maxMs": 412,
+      "runs": 3,
+      "cjkRatio": 0.471,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "我认为最干净的方法是复用现有的披露状态，这样行不会 [probe-screen-mw6er49o-12]",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 412,
+          "timing": {
+            "loadDuration": 1525958,
+            "promptEvalCount": 372,
+            "promptEvalDuration": 65209999,
+            "evalCount": 29,
+            "evalDuration": 341628000
+          },
+          "output": "我认为最干净的方法是复用现有的披露状态，这样行不会 [probe-screen-mw6er49o-10]"
+        },
+        {
+          "ms": 362,
+          "timing": {
+            "loadDuration": 3408917,
+            "promptEvalCount": 372,
+            "promptEvalDuration": 19762000,
+            "evalCount": 29,
+            "evalDuration": 334416000
+          },
+          "output": "我认为最干净的方法是复用现有的披露状态，这样行不会 [probe-screen-mw6er49o-11]"
+        },
+        {
+          "ms": 372,
+          "timing": {
+            "loadDuration": 1503708,
+            "promptEvalCount": 372,
+            "promptEvalDuration": 20620000,
+            "evalCount": 29,
+            "evalDuration": 345766000
+          },
+          "output": "我认为最干净的方法是复用现有的披露状态，这样行不会 [probe-screen-mw6er49o-12]"
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "firstMs": 508,
+      "medianMs": 467,
+      "minMs": 462,
+      "maxMs": 508,
+      "runs": 3,
+      "cjkRatio": 0.672,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "首先打开配置文件。然后修正加载器行。接着重建树。之后检查桌面 profile。如果失败，再读取日志。永远不要碰 session 文件。",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 508,
+          "timing": {
+            "loadDuration": 1493292,
+            "promptEvalCount": 392,
+            "promptEvalDuration": 67332000,
+            "evalCount": 36,
+            "evalDuration": 434228000
+          },
+          "output": "首先打开配置文件。然后修正加载器行。接着重建树。之后检查桌面 profile。如果失败，再读取日志。永远不要碰 session 文件。"
+        },
+        {
+          "ms": 467,
+          "timing": {
+            "loadDuration": 1393416,
+            "promptEvalCount": 392,
+            "promptEvalDuration": 20286000,
+            "evalCount": 36,
+            "evalDuration": 441236000
+          },
+          "output": "首先打开配置文件。然后修正加载器行。接着重建树。之后检查桌面 profile。如果失败，再读取日志。永远不要碰 session 文件。"
+        },
+        {
+          "ms": 462,
+          "timing": {
+            "loadDuration": 1565708,
+            "promptEvalCount": 392,
+            "promptEvalDuration": 20749000,
+            "evalCount": 36,
+            "evalDuration": 435944000
+          },
+          "output": "首先打开配置文件。然后修正加载器行。接着重建树。之后检查桌面 profile。如果失败，再读取日志。永远不要碰 session 文件。"
+        }
+      ]
+    }
+  ]
+}

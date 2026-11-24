@@ -91,6 +91,44 @@ const LONG_D = `Delta ${'d'.repeat(200)} ends here.`;
   assert.equal(result.text.includes('npm run build'), true, `code lost: ${JSON.stringify(result.text)}`);
 }
 
+// --- mixed Chinese + English: keep Chinese verbatim, translate the English, lose nothing ---
+{
+  const calls = [];
+  const engine = {
+    async chat({ user }) {
+      calls.push(user);
+      return `[译]${user}`;
+    },
+  };
+  const translator = createTranslator({ engine, systemPrompt: 'x', cache: freshCache(), ...options });
+  const source = '先检查配置。Then restart the host and confirm the plugin loads.';
+  const result = await translator.translate({ text: source });
+  assert.equal(calls.length, 1, `only the English fragment may reach the engine: ${JSON.stringify(calls)}`);
+  assert.equal(calls[0].includes('先检查配置'), false, 'a Chinese fragment must never be sent to the engine');
+  assert.equal(result.text.includes('先检查配置。'), true, 'the Chinese sentence must survive verbatim');
+  assert.equal(result.text.includes('restart the host'), true, 'the English sentence must still be translated');
+  assert.equal(result.coveredLength, source.length, 'the whole row must be reported as covered');
+}
+
+// --- an echoed answer is rejected by the sanitizer but the text must not vanish ---
+{
+  const engine = { async chat({ user }) { return user; } }; // echo -> sanitizeTranslation returns null
+  const translator = createTranslator({ engine, systemPrompt: 'x', cache: freshCache(), ...options });
+  const source = 'Only English here, and the engine just echoes it back unchanged.';
+  const result = await translator.translate({ text: source, streaming: false });
+  assert.equal(result.text.includes('Only English here'), true, `content must be preserved, got: ${result.text}`);
+}
+
+// --- a purely Chinese row skips the engine entirely ---
+{
+  const calls = [];
+  const engine = { async chat({ user }) { calls.push(user); return '不该被调用'; } };
+  const translator = createTranslator({ engine, systemPrompt: 'x', cache: freshCache(), ...options });
+  const result = await translator.translate({ text: '这是一段完全是中文的思考过程，不需要翻译。' });
+  assert.equal(calls.length, 0, 'a Chinese row must not call the engine');
+  assert.equal(result.skipped, 'already-chinese');
+}
+
 console.log('translator.test.mjs OK');
 
 // --- omission is NOT retried; it is reported ---------------------------------
@@ -206,7 +244,11 @@ console.log('translator.test.mjs OK');
   const before = calls;
   const skipped = await translator.translate({ text: `${LONG_B} while open.` });
   assert.equal(calls, before, 'an open breaker must not touch the engine');
-  assert.equal(skipped.fragments.length, 0);
+  /* Behaviour change in 0.2.6: the row is kept verbatim instead of coming back empty,
+     because an empty answer used to swallow the clause on screen. */
+  assert.equal(skipped.fragments.length, 1, 'the source must be kept, not dropped');
+  assert.equal(skipped.fragments[0].untranslated, true, 'the kept fragment is marked untranslated');
+  assert.equal(skipped.fragments[0].text.includes('while open.'), true);
   assert.equal(translator.circuitState().retryInMs > 0, true, 'the breaker reports when it retries');
 }
 

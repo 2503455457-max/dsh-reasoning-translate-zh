@@ -15,3 +15,7 @@ cordis.patch.yml.bak*
 
 # 依赖
 node_modules/
+
+# macOS 杂物
+.DS_Store
+screening/.DS_Store

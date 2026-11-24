@@ -1,0 +1,69 @@
+{
+  "engine": "Ollama qwen2.5:1.5b",
+  "defaults": {
+    "baseURL": "http://127.0.0.1:11434",
+    "model": "qwen2.5:1.5b",
+    "keepAlive": "30m",
+    "timeoutMs": 120000
+  },
+  "rows": [
+    {
+      "sample": "prose",
+      "firstMs": 3386,
+      "medianMs": 256,
+      "runs": 3,
+      "cjkRatio": 0.768,
+      "missingIdentifiers": [
+        "slot registry"
+      ],
+      "missingMarkers": [],
+      "leaked": false,
+      "output": "用户希望将推理文本流式传输成中文。我先检查一下槽注册表。我需要在较低优先级处影射 assistant-step 的条目，以便内置渲染器可以被包裹。\n会话日志必须保持不变。",
+      "verdict": [
+        "丢失标识符 slot registry"
+      ]
+    },
+    {
+      "sample": "markdown",
+      "firstMs": 1007,
+      "medianMs": 245,
+      "runs": 3,
+      "cjkRatio": 0.796,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "leaked": false,
+      "output": "- 步骤 1：读取配置文件。\n- 步骤 2：修改加载器，使新行插入。现在我应该验证树不会影响桌面的用户设置。",
+      "verdict": [
+        "OK"
+      ]
+    },
+    {
+      "sample": "code",
+      "firstMs": 1114,
+      "medianMs": 228,
+      "runs": 3,
+      "cjkRatio": 0.762,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "leaked": false,
+      "output": "失败的原因是缺少提供者名称。运行以下命令以确认：\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n如果打印出 `MODULE_NOT_FOUND`，则 bundle 从未构建。",
+      "verdict": [
+        "OK"
+      ]
+    },
+    {
+      "sample": "tail",
+      "firstMs": 516,
+      "medianMs": 479,
+      "runs": 3,
+      "cjkRatio": 0.48,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "leaked": false,
+      "output": "我认为最干净的方法是复用现有的披露状态，这样行不会 [probe-bench-mw6ir2wm-12]",
+      "verdict": [
+        "OK"
+      ]
+    }
+  ]
+}

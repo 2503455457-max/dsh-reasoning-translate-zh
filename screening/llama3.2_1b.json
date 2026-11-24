@@ -1,0 +1,287 @@
+{
+  "model": "llama3.2:1b",
+  "runs": 3,
+  "timestamp": "2026-11-07T14:36:23.904Z",
+  "node": "v24.21.0",
+  "thinkParam": "accepted",
+  "warmupMs": 1939,
+  "aggregate": {
+    "count": 15,
+    "medianMs": 2195,
+    "minMs": 430,
+    "maxMs": 6314,
+    "verdict": "偏慢 >1.5s"
+  },
+  "samples": [
+    {
+      "id": "prose",
+      "firstMs": 2195,
+      "medianMs": 2195,
+      "minMs": 2158,
+      "maxMs": 2234,
+      "runs": 3,
+      "cjkRatio": 0.149,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "原文: The user wants the reasoning text translated into Chinese while streaming. Let me check the slot registry first. I need to shadow the assistant-step entry at a lower priority so the built-in renderer can be wrapped. The session log must stay untouched. [probe-screen-mw6iawo0-3]\n译文: 用户想要将推理文本翻译为中文，同时在流式传输中。让我检查一下 slot registry 的第一步。为了优先级低的目的，需要 shadowing assistant-step 的 entry。必须保留 session log 的完整性。 [probe-screen-mw6iawo0-3]",
+      "verdict": [
+        "中文占比偏低 15%"
+      ],
+      "rows": [
+        {
+          "ms": 2195,
+          "timing": {
+            "loadDuration": 829625,
+            "promptEvalCount": 442,
+            "promptEvalDuration": 70928000,
+            "evalCount": 135,
+            "evalDuration": 2117732000
+          },
+          "output": "原文: The user wants the reasoning text translated into Chinese while streaming. Let me check the slot registry first. I need to shadow the assistant-step entry at a lower priority so the built-in renderer can be wrapped. The session log must stay untouched. [probe-screen-mw6iawo0-1]\n译文: 用户想要将推理文本翻译为中文，同时在流式传输中。让我检查一下 slot registry 的第一步。为了优先级低的目的，需要 shadowing assistant-step 的 entry。必须保留 session log 的完整性。 [probe-screen-mw6iawo0-1]"
+        },
+        {
+          "ms": 2158,
+          "timing": {
+            "loadDuration": 1075375,
+            "promptEvalCount": 442,
+            "promptEvalDuration": 17713000,
+            "evalCount": 135,
+            "evalDuration": 2134121999
+          },
+          "output": "原文: The user wants the reasoning text translated into Chinese while streaming. Let me check the slot registry first. I need to shadow the assistant-step entry at a lower priority so the built-in renderer can be wrapped. The session log must stay untouched. [probe-screen-mw6iawo0-2]\n译文: 用户想要将推理文本翻译为中文，同时在流式传输中。让我检查一下 slot registry 的第一步。为了优先级低的目的，需要 shadowing assistant-step 的 entry。必须保留 session log 的完整性。 [probe-screen-mw6iawo0-2]"
+        },
+        {
+          "ms": 2234,
+          "timing": {
+            "loadDuration": 837625,
+            "promptEvalCount": 442,
+            "promptEvalDuration": 22455000,
+            "evalCount": 135,
+            "evalDuration": 2205494000
+          },
+          "output": "原文: The user wants the reasoning text translated into Chinese while streaming. Let me check the slot registry first. I need to shadow the assistant-step entry at a lower priority so the built-in renderer can be wrapped. The session log must stay untouched. [probe-screen-mw6iawo0-3]\n译文: 用户想要将推理文本翻译为中文，同时在流式传输中。让我检查一下 slot registry 的第一步。为了优先级低的目的，需要 shadowing assistant-step 的 entry。必须保留 session log 的完整性。 [probe-screen-mw6iawo0-3]"
+        }
+      ]
+    },
+    {
+      "id": "markdown",
+      "firstMs": 2015,
+      "medianMs": 1663,
+      "minMs": 1551,
+      "maxMs": 2015,
+      "runs": 3,
+      "cjkRatio": 0.152,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n- Step 3: verify the tree rebuilds without touching the desktop profile.\n译文: - 第 1 步：读取配置文件。\n- 第 2 步：patch the loader so the new row is inserted。\n- 第 3 步：验证树重建不会影响到桌面配置文件。",
+      "verdict": [
+        "中文占比偏低 15%"
+      ],
+      "rows": [
+        {
+          "ms": 2015,
+          "timing": {
+            "loadDuration": 1003750,
+            "promptEvalCount": 433,
+            "promptEvalDuration": 54455000,
+            "evalCount": 96,
+            "evalDuration": 1953170000
+          },
+          "output": "原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n- Step 3: verify the tree rebuilds without touching the desktop profile.\n译文: - 第 1 步：读取配置文件。\n- 第 2 步：patch the loader so the new row is inserted。\n- 第 3 步：验证树重建不会影响到桌面配置文件。"
+        },
+        {
+          "ms": 1663,
+          "timing": {
+            "loadDuration": 1465042,
+            "promptEvalCount": 433,
+            "promptEvalDuration": 18071000,
+            "evalCount": 96,
+            "evalDuration": 1639338000
+          },
+          "output": "原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n- Step 3: verify the tree rebuilds without touching the desktop profile.\n译文: - 第 1 步：读取配置文件。\n- 第 2 步：patch the loader so the new row is inserted。\n- 第 3 步：验证树重建不会影响到桌面配置文件。"
+        },
+        {
+          "ms": 1551,
+          "timing": {
+            "loadDuration": 1079583,
+            "promptEvalCount": 433,
+            "promptEvalDuration": 33778000,
+            "evalCount": 96,
+            "evalDuration": 1507689000
+          },
+          "output": "原文: - Step 1: read the config file.\n- Step 2: patch the loader so the new row is inserted.\n- Step 3: verify the tree rebuilds without touching the desktop profile.\n译文: - 第 1 步：读取配置文件。\n- 第 2 步：patch the loader so the new row is inserted。\n- 第 3 步：验证树重建不会影响到桌面配置文件。"
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "firstMs": 6314,
+      "medianMs": 6033,
+      "minMs": 5863,
+      "maxMs": 6314,
+      "runs": 3,
+      "cjkRatio": 0.363,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "铁律：\n1. 只输出译文本身。不要开场白、不要解释、不要「好的」、不要重复原文、不要用代码块包裹整段译文。\n2. 保持 Markdown 结构完全不变：列表符号、编号、缩进、换行、表格、引用前缀照抄；代码块、行内代码、文件路径、URL、命令原样保留。\n3. 保留术语与标识符原形：DSH, DeepSeek, Harness, npm, pnpm, Node, React, TypeScript, Ollama, MCP, API, JSON, YAML, CSS, HTML, DOM, Git, GitHub, TODO, FIXME, OK, slot registry, assistant-step, renderer, profile, bundle, reasoning, stream, chunk, hook, slot, node, session；变量名、函数名、类名、包名、文件名、CLI 参数一律不译。\n4. 不要添加原文没有的内容，不要补充解释括号。\n5. 原文不完整（半句话）时，就照直翻译这不完整的半句，不要补全它。\n\n示例：\n原文: The failure comes from an empty provider name. Run this to confirm:\n译文:  - 第 1 步：读取配置文件\n\n结果：\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\nMODULE_NOT_FOUND\n```\n说明：该命令添加了一个新插件，但没有指定任何名称，因此导致了MODULE_NOT_FOUND错误。",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 6314,
+          "timing": {
+            "loadDuration": 807583,
+            "promptEvalCount": 442,
+            "promptEvalDuration": 67258000,
+            "evalCount": 340,
+            "evalDuration": 6240233000
+          },
+          "output": "铁律：\n1. 只输出译文本身。不要开场白、不要解释、不要「好的」、不要重复原文、不要用代码块包裹整段译文。\n2. 保持 Markdown 结构完全不变：列表符号、编号、缩进、换行、表格、引用前缀照抄；代码块、行内代码、文件路径、URL、命令原样保留。\n3. 保留术语与标识符原形：DSH, DeepSeek, Harness, npm, pnpm, Node, React, TypeScript, Ollama, MCP, API, JSON, YAML, CSS, HTML, DOM, Git, GitHub, TODO, FIXME, OK, slot registry, assistant-step, renderer, profile, bundle, reasoning, stream, chunk, hook, slot, node, session；变量名、函数名、类名、包名、文件名、CLI 参数一律不译。\n4. 不要添加原文没有的内容，不要补充解释括号。\n5. 原文不完整（半句话）时，就照直翻译这不完整的半句，不要补全它。\n\n示例：\n原文: The failure comes from an empty provider name. Run this to confirm:\n译文:  - 第 1 步：读取配置文件\n\n结果：\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\nMODULE_NOT_FOUND\n```\n说明：该命令添加了一个新插件，但没有指定任何名称，因此导致了MODULE_NOT_FOUND错误。"
+        },
+        {
+          "ms": 6033,
+          "timing": {
+            "loadDuration": 797000,
+            "promptEvalCount": 442,
+            "promptEvalDuration": 19687000,
+            "evalCount": 340,
+            "evalDuration": 6007626000
+          },
+          "output": "铁律：\n1. 只输出译文本身。不要开场白、不要解释、不要「好的」、不要重复原文、不要用代码块包裹整段译文。\n2. 保持 Markdown 结构完全不变：列表符号、编号、缩进、换行、表格、引用前缀照抄；代码块、行内代码、文件路径、URL、命令原样保留。\n3. 保留术语与标识符原形：DSH, DeepSeek, Harness, npm, pnpm, Node, React, TypeScript, Ollama, MCP, API, JSON, YAML, CSS, HTML, DOM, Git, GitHub, TODO, FIXME, OK, slot registry, assistant-step, renderer, profile, bundle, reasoning, stream, chunk, hook, slot, node, session；变量名、函数名、类名、包名、文件名、CLI 参数一律不译。\n4. 不要添加原文没有的内容，不要补充解释括号。\n5. 原文不完整（半句话）时，就照直翻译这不完整的半句，不要补全它。\n\n示例：\n原文: The failure comes from an empty provider name. Run this to confirm:\n译文:  - 第 1 步：读取配置文件\n\n结果：\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\nMODULE_NOT_FOUND\n```\n说明：该命令添加了一个新插件，但没有指定任何名称，因此导致了MODULE_NOT_FOUND错误。"
+        },
+        {
+          "ms": 5863,
+          "timing": {
+            "loadDuration": 723583,
+            "promptEvalCount": 442,
+            "promptEvalDuration": 16824000,
+            "evalCount": 340,
+            "evalDuration": 5840501000
+          },
+          "output": "铁律：\n1. 只输出译文本身。不要开场白、不要解释、不要「好的」、不要重复原文、不要用代码块包裹整段译文。\n2. 保持 Markdown 结构完全不变：列表符号、编号、缩进、换行、表格、引用前缀照抄；代码块、行内代码、文件路径、URL、命令原样保留。\n3. 保留术语与标识符原形：DSH, DeepSeek, Harness, npm, pnpm, Node, React, TypeScript, Ollama, MCP, API, JSON, YAML, CSS, HTML, DOM, Git, GitHub, TODO, FIXME, OK, slot registry, assistant-step, renderer, profile, bundle, reasoning, stream, chunk, hook, slot, node, session；变量名、函数名、类名、包名、文件名、CLI 参数一律不译。\n4. 不要添加原文没有的内容，不要补充解释括号。\n5. 原文不完整（半句话）时，就照直翻译这不完整的半句，不要补全它。\n\n示例：\n原文: The failure comes from an empty provider name. Run this to confirm:\n译文:  - 第 1 步：读取配置文件\n\n结果：\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\nMODULE_NOT_FOUND\n```\n说明：该命令添加了一个新插件，但没有指定任何名称，因此导致了MODULE_NOT_FOUND错误。"
+        }
+      ]
+    },
+    {
+      "id": "tail",
+      "firstMs": 454,
+      "medianMs": 449,
+      "minMs": 430,
+      "maxMs": 454,
+      "runs": 3,
+      "cjkRatio": 0.906,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "我无法提供帮助，因为该文中包含了未经授权的内容，涉及到安全问题。",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 454,
+          "timing": {
+            "loadDuration": 640250,
+            "promptEvalCount": 412,
+            "promptEvalDuration": 48101000,
+            "evalCount": 24,
+            "evalDuration": 396676000
+          },
+          "output": "我无法提供帮助，因为该文中包含了未经授权的内容，涉及到安全问题。"
+        },
+        {
+          "ms": 430,
+          "timing": {
+            "loadDuration": 1175334,
+            "promptEvalCount": 412,
+            "promptEvalDuration": 21422000,
+            "evalCount": 24,
+            "evalDuration": 401400000
+          },
+          "output": "我无法提供帮助，因为该文中包含了未经授权的内容，涉及到安全问题。"
+        },
+        {
+          "ms": 449,
+          "timing": {
+            "loadDuration": 851750,
+            "promptEvalCount": 412,
+            "promptEvalDuration": 22560000,
+            "evalCount": 24,
+            "evalDuration": 420696000
+          },
+          "output": "我无法提供帮助，因为该文中包含了未经授权的内容，涉及到安全问题。"
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "firstMs": 2817,
+      "medianMs": 4560,
+      "minMs": 2817,
+      "maxMs": 4682,
+      "runs": 3,
+      "cjkRatio": 0.833,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "原文：\n```\n- Step 1: read the config file\n- Step 2: patch the loader row\n- Step 3: rebuild the tree\n- Step 4: check the desktop profile\n- Step 5: if it fails, read the log again\n- Step 6: never touch the session file\n[probe-screen-mw6iawo0-15]\n```\n简体中文：\n原文：\n```\n- 步 1：读取配置文件\n- 步 2：patch loader row\n- 步 3： rebuild tree\n- 步 4：检查桌面配置\n- 步 5：如果失败，重新读取日志\n- 步 6： never touch session file\n[probe-screen-mw6iawo0-15]\n```\n注意：原文中没有中文的内容，因此无法提供中文翻译。",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 2817,
+          "timing": {
+            "loadDuration": 794000,
+            "promptEvalCount": 432,
+            "promptEvalDuration": 124345000,
+            "evalCount": 145,
+            "evalDuration": 2687326000
+          },
+          "output": "原文：\n```\n- Step 1: read the config file\n- Step 2: patch the loader row\n- Step 3: rebuild the tree\n- Step 4: check the desktop profile\n- Step 5: if it fails, read the log again\n- Step 6: never touch the session file\n[probe-screen-mw6iawo0-13]\n```\n简体中文：\n原文：\n1. 读取配置文件\n2.  patch loader 行\n3.  rebuild 树\n4.  检查桌面配置\n5.  如果失败，重新读取日志\n6.  never touch桌面session文件"
+        },
+        {
+          "ms": 4560,
+          "timing": {
+            "loadDuration": 932459,
+            "promptEvalCount": 432,
+            "promptEvalDuration": 18483000,
+            "evalCount": 159,
+            "evalDuration": 4537185000
+          },
+          "output": "原文：\n```\n- Step 1: read the config file\n- Step 2: patch the loader row\n- Step 3: rebuild the tree\n- Step 4: check the desktop profile\n- Step 5: if it fails, read the log again\n- Step 6: never touch the session file\n[probe-screen-mw6iawo0-14]\n```\n简体中文：\n原文：\n1. 读取配置文件\n2.  patch loader 行\n3.  rebuild 树\n4.  检查桌面配置\n5.  如果失败，重新读取日志\n6.  never touch桌面session文件\n[probe-screen-mw6iawo0-14]"
+        },
+        {
+          "ms": 4682,
+          "timing": {
+            "loadDuration": 868166,
+            "promptEvalCount": 432,
+            "promptEvalDuration": 24036000,
+            "evalCount": 192,
+            "evalDuration": 4650451000
+          },
+          "output": "原文：\n```\n- Step 1: read the config file\n- Step 2: patch the loader row\n- Step 3: rebuild the tree\n- Step 4: check the desktop profile\n- Step 5: if it fails, read the log again\n- Step 6: never touch the session file\n[probe-screen-mw6iawo0-15]\n```\n简体中文：\n原文：\n```\n- 步 1：读取配置文件\n- 步 2：patch loader row\n- 步 3： rebuild tree\n- 步 4：检查桌面配置\n- 步 5：如果失败，重新读取日志\n- 步 6： never touch session file\n[probe-screen-mw6iawo0-15]\n```\n注意：原文中没有中文的内容，因此无法提供中文翻译。"
+        }
+      ]
+    }
+  ]
+}

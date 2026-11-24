@@ -1,0 +1,291 @@
+{
+  "model": "phi4-mini",
+  "runs": 3,
+  "timestamp": "2026-11-07T14:37:09.325Z",
+  "node": "v24.21.0",
+  "thinkParam": "accepted",
+  "warmupMs": 4957,
+  "aggregate": {
+    "count": 15,
+    "medianMs": 2241,
+    "minMs": 1180,
+    "maxMs": 2845,
+    "verdict": "偏慢 >1.5s"
+  },
+  "samples": [
+    {
+      "id": "prose",
+      "firstMs": 2845,
+      "medianMs": 2514,
+      "minMs": 2241,
+      "maxMs": 2845,
+      "runs": 3,
+      "cjkRatio": 0.369,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "用户想要在流式传输中将推理文本翻译成中文。先检查 slot registry。需要在 built-in renderer 之前设置 assistant-step 的 shadow entry 以更低的优先级。会话日志必须保持原样。[probe-screen-mw6ibvpp-3]",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 2845,
+          "timing": {
+            "loadDuration": 746500,
+            "promptEvalCount": 415,
+            "promptEvalDuration": 211464000,
+            "evalCount": 65,
+            "evalDuration": 2626354000
+          },
+          "output": "用户想要在流式传输中将推理文本翻译成中文。先检查 slot registry。需要在 built-in renderer 之前设置 assistant-step 的 shadow entry 以更低的优先级。会话日志必须保持原样。[probe-screen-mw6ibvpp-1]"
+        },
+        {
+          "ms": 2514,
+          "timing": {
+            "loadDuration": 727667,
+            "promptEvalCount": 415,
+            "promptEvalDuration": 124868000,
+            "evalCount": 65,
+            "evalDuration": 2380259000
+          },
+          "output": "用户想要在流式传输中将推理文本翻译成中文。先检查 slot registry。需要在 built-in renderer 之前设置 assistant-step 的 shadow entry 以更低的优先级。会话日志必须保持原样。[probe-screen-mw6ibvpp-2]"
+        },
+        {
+          "ms": 2241,
+          "timing": {
+            "loadDuration": 832584,
+            "promptEvalCount": 415,
+            "promptEvalDuration": 54412000,
+            "evalCount": 65,
+            "evalDuration": 2177554000
+          },
+          "output": "用户想要在流式传输中将推理文本翻译成中文。先检查 slot registry。需要在 built-in renderer 之前设置 assistant-step 的 shadow entry 以更低的优先级。会话日志必须保持原样。[probe-screen-mw6ibvpp-3]"
+        }
+      ]
+    },
+    {
+      "id": "markdown",
+      "firstMs": 2064,
+      "medianMs": 2008,
+      "minMs": 1936,
+      "maxMs": 2064,
+      "runs": 3,
+      "cjkRatio": 0.514,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "- 第 1 步：读取配置文件。\n- 第 2 步：修改加载器，使新行插入。\n\n现在我应该验证树重建不影响桌面配置。 [probe-screen-mw6ibvpp-6]",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 2064,
+          "timing": {
+            "loadDuration": 862042,
+            "promptEvalCount": 406,
+            "promptEvalDuration": 179904000,
+            "evalCount": 53,
+            "evalDuration": 1876714000
+          },
+          "output": "- 第 1 步：读取配置文件。\n- 第 2 步：修改加载器，使新行插入。\n\n现在我应该验证树重建不影响桌面配置。 [probe-screen-mw6ibvpp-4]"
+        },
+        {
+          "ms": 2008,
+          "timing": {
+            "loadDuration": 1135834,
+            "promptEvalCount": 406,
+            "promptEvalDuration": 56186000,
+            "evalCount": 53,
+            "evalDuration": 1944858000
+          },
+          "output": "- 第 1 步：读取配置文件。\n- 第 2 步：修改加载器，使新行插入。\n\n现在我应该验证树重建不影响桌面配置。 [probe-screen-mw6ibvpp-5]"
+        },
+        {
+          "ms": 1936,
+          "timing": {
+            "loadDuration": 900625,
+            "promptEvalCount": 406,
+            "promptEvalDuration": 56094000,
+            "evalCount": 53,
+            "evalDuration": 1873538000
+          },
+          "output": "- 第 1 步：读取配置文件。\n- 第 2 步：修改加载器，使新行插入。\n\n现在我应该验证树重建不影响桌面配置。 [probe-screen-mw6ibvpp-6]"
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "firstMs": 2308,
+      "medianMs": 2246,
+      "minMs": 2078,
+      "maxMs": 2308,
+      "runs": 3,
+      "cjkRatio": 0.338,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "- 步骤 1：读取配置文件\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n如果那会打印 MODULE_NOT_FOUND 那个模块从未构建过。[probe-screen-mw6ibvpp-9]",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 2308,
+          "timing": {
+            "loadDuration": 758166,
+            "promptEvalCount": 415,
+            "promptEvalDuration": 214465000,
+            "evalCount": 61,
+            "evalDuration": 2086277000
+          },
+          "output": "- 步骤 1：读取配置文件\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n如果那会打印 MODULE_NOT_FOUND 那个模块从未构建过。[probe-screen-mw6ibvpp-7]"
+        },
+        {
+          "ms": 2246,
+          "timing": {
+            "loadDuration": 1011208,
+            "promptEvalCount": 415,
+            "promptEvalDuration": 69828000,
+            "evalCount": 61,
+            "evalDuration": 2167619000
+          },
+          "output": "- 步骤 1：读取配置文件\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n如果那会打印 MODULE_NOT_FOUND 那个模块从未构建过。[probe-screen-mw6ibvpp-8]"
+        },
+        {
+          "ms": 2078,
+          "timing": {
+            "loadDuration": 779750,
+            "promptEvalCount": 415,
+            "promptEvalDuration": 53202000,
+            "evalCount": 61,
+            "evalDuration": 2017135000
+          },
+          "output": "- 步骤 1：读取配置文件\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n如果那会打印 MODULE_NOT_FOUND 那个模块从未构建过。[probe-screen-mw6ibvpp-9]"
+        }
+      ]
+    },
+    {
+      "id": "tail",
+      "firstMs": 1194,
+      "medianMs": 1194,
+      "minMs": 1180,
+      "maxMs": 1272,
+      "runs": 3,
+      "cjkRatio": 0.311,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "- 步骤 1：重用现有的显示状态，以避免 [probe-screen-mw6ibvpp-12]。",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 1194,
+          "timing": {
+            "loadDuration": 906750,
+            "promptEvalCount": 385,
+            "promptEvalDuration": 151607000,
+            "evalCount": 30,
+            "evalDuration": 1036421000
+          },
+          "output": "- 步骤 1：重用现有的显示状态，以避免 [probe-screen-mw6ibvpp-10]。"
+        },
+        {
+          "ms": 1180,
+          "timing": {
+            "loadDuration": 950334,
+            "promptEvalCount": 385,
+            "promptEvalDuration": 65174000,
+            "evalCount": 30,
+            "evalDuration": 1107458000
+          },
+          "output": "- 步骤 1：重用现有的显示状态，以避免 [probe-screen-mw6ibvpp-11]。"
+        },
+        {
+          "ms": 1272,
+          "timing": {
+            "loadDuration": 1443291,
+            "promptEvalCount": 385,
+            "promptEvalDuration": 68759000,
+            "evalCount": 30,
+            "evalDuration": 1194783000
+          },
+          "output": "- 步骤 1：重用现有的显示状态，以避免 [probe-screen-mw6ibvpp-12]。"
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "firstMs": 2571,
+      "medianMs": 2490,
+      "minMs": 2322,
+      "maxMs": 2571,
+      "runs": 3,
+      "cjkRatio": 0.544,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [
+        [
+          "profile"
+        ]
+      ],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "- 第 1 步：打开配置文件。\n- 然后修改加载行。\n- 接下来重建树。\n- 然后检查桌面配置。\n- 如果失败，重新读取日志。\n- 永远不要修改会话文件。[probe-screen-mw6ibvpp-15]",
+      "verdict": [
+        "疑似漏句（缺 profile）"
+      ],
+      "rows": [
+        {
+          "ms": 2571,
+          "timing": {
+            "loadDuration": 748958,
+            "promptEvalCount": 405,
+            "promptEvalDuration": 197589000,
+            "evalCount": 64,
+            "evalDuration": 2366631000
+          },
+          "output": "- 第 1 步：打开配置文件。\n- 然后修改加载行。\n- 接下来重建树。\n- 然后检查桌面配置。\n- 如果失败，重新读取日志。\n- 永远不要修改会话文件。[probe-screen-mw6ibvpp-13]"
+        },
+        {
+          "ms": 2490,
+          "timing": {
+            "loadDuration": 612292,
+            "promptEvalCount": 405,
+            "promptEvalDuration": 54535000,
+            "evalCount": 64,
+            "evalDuration": 2429392000
+          },
+          "output": "- 第 1 步：打开配置文件。\n- 然后修改加载行。\n- 接下来重建树。\n- 然后检查桌面配置。\n- 如果失败，重新读取日志。\n- 永远不要修改会话文件。[probe-screen-mw6ibvpp-14]"
+        },
+        {
+          "ms": 2322,
+          "timing": {
+            "loadDuration": 749125,
+            "promptEvalCount": 405,
+            "promptEvalDuration": 55594000,
+            "evalCount": 64,
+            "evalDuration": 2260296000
+          },
+          "output": "- 第 1 步：打开配置文件。\n- 然后修改加载行。\n- 接下来重建树。\n- 然后检查桌面配置。\n- 如果失败，重新读取日志。\n- 永远不要修改会话文件。[probe-screen-mw6ibvpp-15]"
+        }
+      ]
+    }
+  ]
+}

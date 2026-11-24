@@ -1,0 +1,298 @@
+{
+  "model": "llama3.2:3b",
+  "runs": 3,
+  "timestamp": "2026-11-07T14:37:45.616Z",
+  "node": "v24.21.0",
+  "thinkParam": "accepted",
+  "warmupMs": 3185,
+  "aggregate": {
+    "count": 15,
+    "medianMs": 1953,
+    "minMs": 1158,
+    "maxMs": 4105,
+    "verdict": "偏慢 >1.5s"
+  },
+  "samples": [
+    {
+      "id": "prose",
+      "firstMs": 1970,
+      "medianMs": 1970,
+      "minMs": 1701,
+      "maxMs": 2219,
+      "runs": 3,
+      "cjkRatio": 0.822,
+      "missingIdentifiers": [
+        "slot registry",
+        "assistant-step"
+      ],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "用户想要在流式推理的同时将推理文本翻译成中文。先检查一下槽 registry。需要在助手步骤中降低优先级，以便包裹内置渲染器。会话日志必须保持不变。",
+      "verdict": [
+        "丢失标识符 slot registry, assistant-step"
+      ],
+      "rows": [
+        {
+          "ms": 1970,
+          "timing": {
+            "loadDuration": 867750,
+            "promptEvalCount": 441,
+            "promptEvalDuration": 214041000,
+            "evalCount": 61,
+            "evalDuration": 1750088000
+          },
+          "output": "用户想要在流式推理的同时将推理文本翻译成中文。先检查一下槽 registry。需要在助手步骤中降低优先级，以便包裹内置渲染器。会话日志必须保持不变。"
+        },
+        {
+          "ms": 1701,
+          "timing": {
+            "loadDuration": 773458,
+            "promptEvalCount": 441,
+            "promptEvalDuration": 44348000,
+            "evalCount": 61,
+            "evalDuration": 1650372000
+          },
+          "output": "用户想要在流式推理的同时将推理文本翻译成中文。先检查一下槽 registry。需要在助手步骤中降低优先级，以便包裹内置渲染器。会话日志必须保持不变。"
+        },
+        {
+          "ms": 2219,
+          "timing": {
+            "loadDuration": 655333,
+            "promptEvalCount": 441,
+            "promptEvalDuration": 51331000,
+            "evalCount": 61,
+            "evalDuration": 2163079000
+          },
+          "output": "用户想要在流式推理的同时将推理文本翻译成中文。先检查一下槽 registry。需要在助手步骤中降低优先级，以便包裹内置渲染器。会话日志必须保持不变。"
+        }
+      ]
+    },
+    {
+      "id": "markdown",
+      "firstMs": 2707,
+      "medianMs": 2726,
+      "minMs": 2707,
+      "maxMs": 4105,
+      "runs": 3,
+      "cjkRatio": 0.527,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "- 第 1 步：读取配置文件。\n- 第 2 步：修复载入器，插入新行。\n现在我应该验证树重建没有影响桌面配置文件。 [probe-screen-mw6icnps-6]",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 2707,
+          "timing": {
+            "loadDuration": 732583,
+            "promptEvalCount": 432,
+            "promptEvalDuration": 242766000,
+            "evalCount": 57,
+            "evalDuration": 2458259000
+          },
+          "output": "- 第 1 步：读取配置文件。\n- 第 2 步：修复载入器，插入新行。\n现在我应该验证树重建没有影响桌面配置文件。 [probe-screen-mw6icnps-4]"
+        },
+        {
+          "ms": 4105,
+          "timing": {
+            "loadDuration": 838875,
+            "promptEvalCount": 432,
+            "promptEvalDuration": 77649000,
+            "evalCount": 57,
+            "evalDuration": 4019123000
+          },
+          "output": "- 第 1 步：读取配置文件。\n- 第 2 步：修复载入器，插入新行。\n现在我应该验证树重建没有影响桌面配置文件。 [probe-screen-mw6icnps-5]"
+        },
+        {
+          "ms": 2726,
+          "timing": {
+            "loadDuration": 898583,
+            "promptEvalCount": 432,
+            "promptEvalDuration": 114293000,
+            "evalCount": 57,
+            "evalDuration": 2605880000
+          },
+          "output": "- 第 1 步：读取配置文件。\n- 第 2 步：修复载入器，插入新行。\n现在我应该验证树重建没有影响桌面配置文件。 [probe-screen-mw6icnps-6]"
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "firstMs": 2106,
+      "medianMs": 1975,
+      "minMs": 1953,
+      "maxMs": 2106,
+      "runs": 3,
+      "cjkRatio": 0.576,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "失败的原因是提供者名称为空。运行以下命令来确认：\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n如果打印出MODULE_NOT_FOUND，则表明包 never 被构建。",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 2106,
+          "timing": {
+            "loadDuration": 1485958,
+            "promptEvalCount": 441,
+            "promptEvalDuration": 280398000,
+            "evalCount": 54,
+            "evalDuration": 1819233000
+          },
+          "output": "失败的原因是提供者名称为空。运行以下命令来确认：\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n如果打印出MODULE_NOT_FOUND，则表明包 never 被构建。"
+        },
+        {
+          "ms": 1953,
+          "timing": {
+            "loadDuration": 852250,
+            "promptEvalCount": 441,
+            "promptEvalDuration": 55486000,
+            "evalCount": 54,
+            "evalDuration": 1891920000
+          },
+          "output": "失败的原因是提供者名称为空。运行以下命令来确认：\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n如果打印出MODULE_NOT_FOUND，则表明包 never 被构建。"
+        },
+        {
+          "ms": 1975,
+          "timing": {
+            "loadDuration": 1172458,
+            "promptEvalCount": 441,
+            "promptEvalDuration": 61848000,
+            "evalCount": 54,
+            "evalDuration": 1907823000
+          },
+          "output": "失败的原因是提供者名称为空。运行以下命令来确认：\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n如果打印出MODULE_NOT_FOUND，则表明包 never 被构建。"
+        }
+      ]
+    },
+    {
+      "id": "tail",
+      "firstMs": 1451,
+      "medianMs": 1268,
+      "minMs": 1158,
+      "maxMs": 1451,
+      "runs": 3,
+      "cjkRatio": 0.449,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "我认为最干净的方法是复用现有的披露状态，避免了 [probe-screen-mw6icnps-12]",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 1451,
+          "timing": {
+            "loadDuration": 980958,
+            "promptEvalCount": 411,
+            "promptEvalDuration": 188593000,
+            "evalCount": 36,
+            "evalDuration": 1255479000
+          },
+          "output": "我认为最干净的方法是复用现有的披露状态，否则行就不会有 [probe-screen-mw6icnps-10]"
+        },
+        {
+          "ms": 1268,
+          "timing": {
+            "loadDuration": 1060084,
+            "promptEvalCount": 411,
+            "promptEvalDuration": 51606000,
+            "evalCount": 36,
+            "evalDuration": 1210215000
+          },
+          "output": "我认为最干净的方法是复用现有的披露状态，否则行就不会有 [probe-screen-mw6icnps-11]"
+        },
+        {
+          "ms": 1158,
+          "timing": {
+            "loadDuration": 714125,
+            "promptEvalCount": 411,
+            "promptEvalDuration": 57911000,
+            "evalCount": 33,
+            "evalDuration": 1094992000
+          },
+          "output": "我认为最干净的方法是复用现有的披露状态，避免了 [probe-screen-mw6icnps-12]"
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "firstMs": 1572,
+      "medianMs": 1552,
+      "minMs": 1364,
+      "maxMs": 1572,
+      "runs": 3,
+      "cjkRatio": 0.877,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [
+        [
+          "loader",
+          "加载"
+        ],
+        [
+          "profile"
+        ]
+      ],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "首先打开配置文件。然后修复载入器行。接下来重建树。检查桌面配置文件后，如果失败，重新读日志。永远不要触摸会话文件。",
+      "verdict": [
+        "疑似漏句（缺 loader/profile）"
+      ],
+      "rows": [
+        {
+          "ms": 1572,
+          "timing": {
+            "loadDuration": 955916,
+            "promptEvalCount": 431,
+            "promptEvalDuration": 176667000,
+            "evalCount": 44,
+            "evalDuration": 1390349000
+          },
+          "output": "首先打开配置文件。然后修复载入器行。接下来重建树。检查桌面配置文件后，如果失败，重新读日志。永远不要触摸会话文件。"
+        },
+        {
+          "ms": 1552,
+          "timing": {
+            "loadDuration": 816500,
+            "promptEvalCount": 431,
+            "promptEvalDuration": 53839000,
+            "evalCount": 44,
+            "evalDuration": 1492316000
+          },
+          "output": "首先打开配置文件。然后修复载入器行。接下来重建树。检查桌面配置文件后，如果失败，重新读日志。永远不要触摸会话文件。"
+        },
+        {
+          "ms": 1364,
+          "timing": {
+            "loadDuration": 1091667,
+            "promptEvalCount": 431,
+            "promptEvalDuration": 51443000,
+            "evalCount": 44,
+            "evalDuration": 1307706000
+          },
+          "output": "首先打开配置文件。然后修复载入器行。接下来重建树。检查桌面配置文件后，如果失败，重新读日志。永远不要触摸会话文件。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "model": "qwen2.5:3b",
+  "runs": 3,
+  "timestamp": "2026-11-07T13:13:13.994Z",
+  "node": "v24.21.0",
+  "thinkParam": "accepted",
+  "warmupMs": 8975,
+  "aggregate": {
+    "count": 15,
+    "medianMs": 1478,
+    "minMs": 634,
+    "maxMs": 1745,
+    "verdict": "可用 <1.5s"
+  },
+  "samples": [
+    {
+      "id": "prose",
+      "firstMs": 1733,
+      "medianMs": 1697,
+      "minMs": 1650,
+      "maxMs": 1733,
+      "runs": 3,
+      "cjkRatio": 0.683,
+      "missingIdentifiers": [
+        "slot registry",
+        "assistant-step"
+      ],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "用户想要在流式传输时将推理文本翻译成中文。先检查一下槽注册表。我需要在较低优先级下遮掩助手步骤条目，以便内置渲染器可以被包裹。会话日志必须保持不变。\\[probe-screen-mw6fbyfe-3\\]",
+      "verdict": [
+        "丢失标识符 slot registry, assistant-step"
+      ],
+      "rows": [
+        {
+          "ms": 1733,
+          "timing": {
+            "loadDuration": 754125,
+            "promptEvalCount": 400,
+            "promptEvalDuration": 202148000,
+            "evalCount": 65,
+            "evalDuration": 1520738000
+          },
+          "output": "用户想要在流式传输时将推理文本翻译成中文。先检查一下槽注册表。我需要在较低优先级下遮掩助手步骤条目，以便内置渲染器可以被包裹。会话日志必须保持不变。\\[probe-screen-mw6fbyfe-1\\]"
+        },
+        {
+          "ms": 1697,
+          "timing": {
+            "loadDuration": 833500,
+            "promptEvalCount": 400,
+            "promptEvalDuration": 185596000,
+            "evalCount": 65,
+            "evalDuration": 1504641000
+          },
+          "output": "用户想要在流式传输时将推理文本翻译成中文。先检查一下槽注册表。我需要在较低优先级下遮掩助手步骤条目，以便内置渲染器可以被包裹。会话日志必须保持不变。\\[probe-screen-mw6fbyfe-2\\]"
+        },
+        {
+          "ms": 1650,
+          "timing": {
+            "loadDuration": 837125,
+            "promptEvalCount": 400,
+            "promptEvalDuration": 38635000,
+            "evalCount": 65,
+            "evalDuration": 1604418000
+          },
+          "output": "用户想要在流式传输时将推理文本翻译成中文。先检查一下槽注册表。我需要在较低优先级下遮掩助手步骤条目，以便内置渲染器可以被包裹。会话日志必须保持不变。\\[probe-screen-mw6fbyfe-3\\]"
+        }
+      ]
+    },
+    {
+      "id": "markdown",
+      "firstMs": 1745,
+      "medianMs": 1478,
+      "minMs": 1414,
+      "maxMs": 1745,
+      "runs": 3,
+      "cjkRatio": 0.539,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "- 第 1 步：读取配置文件。\n- 第 2 步：修改加载器，使新行被插入。\n\n现在我应该验证树重建不会影响桌面配置文件。[probe-screen-mw6fbyfe-6]",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 1745,
+          "timing": {
+            "loadDuration": 835333,
+            "promptEvalCount": 391,
+            "promptEvalDuration": 246340000,
+            "evalCount": 54,
+            "evalDuration": 1492633000
+          },
+          "output": "- 第 1 步：读取配置文件。\n- 第 2 步：修改加载器，使新行被插入。\n\n现在我应该验证树重建不会影响桌面配置文件。[probe-screen-mw6fbyfe-4]"
+        },
+        {
+          "ms": 1478,
+          "timing": {
+            "loadDuration": 860417,
+            "promptEvalCount": 391,
+            "promptEvalDuration": 49591000,
+            "evalCount": 54,
+            "evalDuration": 1422404000
+          },
+          "output": "- 第 1 步：读取配置文件。\n- 第 2 步：修改加载器，使新行被插入。\n\n现在我应该验证树重建不会影响桌面配置文件。[probe-screen-mw6fbyfe-5]"
+        },
+        {
+          "ms": 1414,
+          "timing": {
+            "loadDuration": 751709,
+            "promptEvalCount": 391,
+            "promptEvalDuration": 43646000,
+            "evalCount": 54,
+            "evalDuration": 1364533000
+          },
+          "output": "- 第 1 步：读取配置文件。\n- 第 2 步：修改加载器，使新行被插入。\n\n现在我应该验证树重建不会影响桌面配置文件。[probe-screen-mw6fbyfe-6]"
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "firstMs": 1730,
+      "medianMs": 1530,
+      "minMs": 1525,
+      "maxMs": 1730,
+      "runs": 3,
+      "cjkRatio": 0.507,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "失败来自一个空的提供者名称。运行以下命令来确认：\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n如果这打印出 `MODULE_NOT_FOUND`，则表示 bundle 从未构建过。[probe-screen-mw6fbyfe-9]",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 1730,
+          "timing": {
+            "loadDuration": 696375,
+            "promptEvalCount": 400,
+            "promptEvalDuration": 230949000,
+            "evalCount": 68,
+            "evalDuration": 1493106000
+          },
+          "output": "失败来自一个空的提供者名称。运行以下命令来确认：\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n如果这打印出 `MODULE_NOT_FOUND`，则表示 bundle 从未构建过。[probe-screen-mw6fbyfe-7]"
+        },
+        {
+          "ms": 1525,
+          "timing": {
+            "loadDuration": 1445792,
+            "promptEvalCount": 400,
+            "promptEvalDuration": 37665000,
+            "evalCount": 68,
+            "evalDuration": 1480601000
+          },
+          "output": "失败来自一个空的提供者名称。运行以下命令来确认：\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n如果这打印出 `MODULE_NOT_FOUND`，则表示 bundle 从未构建过。[probe-screen-mw6fbyfe-8]"
+        },
+        {
+          "ms": 1530,
+          "timing": {
+            "loadDuration": 1238291,
+            "promptEvalCount": 400,
+            "promptEvalDuration": 36821000,
+            "evalCount": 68,
+            "evalDuration": 1486791000
+          },
+          "output": "失败来自一个空的提供者名称。运行以下命令来确认：\n```bash\ndsh plugin --profile desktop add file:/tmp/dsh-think-zh\n```\n如果这打印出 `MODULE_NOT_FOUND`，则表示 bundle 从未构建过。[probe-screen-mw6fbyfe-9]"
+        }
+      ]
+    },
+    {
+      "id": "tail",
+      "firstMs": 749,
+      "medianMs": 653,
+      "minMs": 634,
+      "maxMs": 749,
+      "runs": 3,
+      "cjkRatio": 0.472,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "我认为最干净的方法是重用现有的披露状态，这样行就不会 [probe-screen-mw6fbyfe-12]。",
+      "verdict": [
+        "OK"
+      ],
+      "rows": [
+        {
+          "ms": 749,
+          "timing": {
+            "loadDuration": 907500,
+            "promptEvalCount": 371,
+            "promptEvalDuration": 131258999,
+            "evalCount": 29,
+            "evalDuration": 612525000
+          },
+          "output": "我认为最干净的方法是重用现有的披露状态，这样行就不会 [probe-screen-mw6fbyfe-10]。"
+        },
+        {
+          "ms": 653,
+          "timing": {
+            "loadDuration": 717542,
+            "promptEvalCount": 371,
+            "promptEvalDuration": 40684000,
+            "evalCount": 29,
+            "evalDuration": 607929000
+          },
+          "output": "我认为最干净的方法是重用现有的披露状态，这样行就不会 [probe-screen-mw6fbyfe-11]。"
+        },
+        {
+          "ms": 634,
+          "timing": {
+            "loadDuration": 711333,
+            "promptEvalCount": 371,
+            "promptEvalDuration": 37367000,
+            "evalCount": 29,
+            "evalDuration": 591481000
+          },
+          "output": "我认为最干净的方法是重用现有的披露状态，这样行就不会 [probe-screen-mw6fbyfe-12]。"
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "firstMs": 1208,
+      "medianMs": 1157,
+      "minMs": 1108,
+      "maxMs": 1208,
+      "runs": 3,
+      "cjkRatio": 0.573,
+      "missingIdentifiers": [],
+      "missingMarkers": [],
+      "missingGroups": [
+        [
+          "profile"
+        ]
+      ],
+      "leaked": false,
+      "thinkingResidue": false,
+      "thinkParam": "accepted",
+      "output": "打开配置文件。然后修补加载行。接下来重建树。之后检查桌面配置。如果失败，再读一次日志。永远不要触碰会话文件。\\[probe-screen-mw6fbyfe-15\\]",
+      "verdict": [
+        "疑似漏句（缺 profile）"
+      ],
+      "rows": [
+        {
+          "ms": 1208,
+          "timing": {
+            "loadDuration": 760916,
+            "promptEvalCount": 391,
+            "promptEvalDuration": 136967000,
+            "evalCount": 50,
+            "evalDuration": 1065916999
+          },
+          "output": "打开配置文件。然后修补加载行。接下来重建树。之后检查桌面配置。如果失败，再读一次日志。永远不要触碰会话文件。\\[probe-screen-mw6fbyfe-13\\]"
+        },
+        {
+          "ms": 1157,
+          "timing": {
+            "loadDuration": 1243500,
+            "promptEvalCount": 391,
+            "promptEvalDuration": 37108000,
+            "evalCount": 50,
+            "evalDuration": 1114967000
+          },
+          "output": "打开配置文件。然后修补加载行。接下来重建树。之后检查桌面配置。如果失败，再读一次日志。永远不要触碰会话文件。\\[probe-screen-mw6fbyfe-14\\]"
+        },
+        {
+          "ms": 1108,
+          "timing": {
+            "loadDuration": 1324291,
+            "promptEvalCount": 391,
+            "promptEvalDuration": 41519000,
+            "evalCount": 50,
+            "evalDuration": 1061498000
+          },
+          "output": "打开配置文件。然后修补加载行。接下来重建树。之后检查桌面配置。如果失败，再读一次日志。永远不要触碰会话文件。\\[probe-screen-mw6fbyfe-15\\]"
+        }
+      ]
+    }
+  ]
+}
