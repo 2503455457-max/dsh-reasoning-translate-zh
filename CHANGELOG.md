@@ -3,6 +3,22 @@
 本项目遵循 [语义化版本](https://semver.org/lang/zh-CN/)。DSH 目前处于 rc 阶段，
 插件的小版本可能因上游内部约定变化而包含不兼容调整。
 
+## v0.2.8 — 2026-12-15
+
+适配 DSH 0.3.0-rc.2 的 slot「abdicate」机制。
+
+### 修复 / 加固
+
+- 0.3 起，`conversation.chat.node` 的条目渲染一旦抛错，slot 会把它**永久标记为不生效**
+  （`reportEntryError(..., {abdicate:true})`），之后整段聊天退回内置渲染器（英文），
+  且只记在渲染器内部，插件拿不到错误文本。
+- 新增 `ShadowFailureBoundary`（class 错误边界）包住影子渲染树：子组件
+  （`TranslationFetcher` / `TranslatedBody`）抛错时先被它接住，把完整错误
+  （message + stack + componentStack）写进 `/dsh-think-zh/log`，该节点降级为内置英文
+  但**条目不会被 abdicate**；节点数据变化后自动重试。
+- `componentDidMount` / `componentDidUpdate` 加 try/catch，同样上报错误。
+- 开发时验证：构建后 DSH 的 client HMR 会自动重载新条目，无需重启应用。
+
 ## v0.2.7 — 2026-12-13
 
 适配 DSH 0.3.0-rc.1。

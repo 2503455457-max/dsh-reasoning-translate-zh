@@ -720,6 +720,44 @@ export function apply(ctx) {
        * host (/dsh-think-zh/log) so they can be diagnosed without a console.
        */
       /**
+       * The slot outlet abdicates an entry for the rest of the session when its
+       * render throws (0.3: reportEntryError(..., {abdicate:true})) and falls back to
+       * the built-in renderer forever. This boundary catches failures from our
+       * children (TranslationFetcher / TranslatedBody) before they reach the outlet,
+       * reports the real message, and degrades to the built-in view for this node.
+       */
+      class ShadowFailureBoundary extends React.Component {
+        constructor(props) {
+          super(props);
+          this.state = { failed: false };
+        }
+
+        static getDerivedStateFromError() {
+          return { failed: true };
+        }
+
+        componentDidCatch(error, info) {
+          try {
+            this.props.onError(error, info);
+          } catch {
+            /* reporting must never throw */
+          }
+        }
+
+        componentDidUpdate(previous) {
+          /* A failed row retries as soon as its node data changes, so a transient
+             error does not leave that row stuck in the English fallback. */
+          if (this.state.failed && previous.resetKey !== this.props.resetKey) {
+            this.setState({ failed: false });
+          }
+        }
+
+        render() {
+          return this.state.failed ? this.props.fallback : this.props.children;
+        }
+      }
+
+      /**
        * Deliberately a class component: this path used to call hooks from a plain
        * helper, which only works while the entry renders inside the same React root.
        * Once the host rendered the node from a second root, hooks threw
@@ -749,13 +787,23 @@ export function apply(ctx) {
         }
 
         componentDidMount() {
-          this.refreshIdentities();
-          this.offs.push(subscribeTranslations(this.onTranslation));
-          this.offs.push(subscribeTranslationErrors(this.onTranslation));
+          try {
+            this.refreshIdentities();
+            this.offs.push(subscribeTranslations(this.onTranslation));
+            this.offs.push(subscribeTranslationErrors(this.onTranslation));
+          } catch (error) {
+            runtime.lastError = String(error?.stack ?? error);
+            report(`shadow mount error: ${runtime.lastError}`);
+          }
         }
 
         componentDidUpdate() {
-          this.refreshIdentities();
+          try {
+            this.refreshIdentities();
+          } catch (error) {
+            runtime.lastError = String(error?.stack ?? error);
+            report(`shadow update error: ${runtime.lastError}`);
+          }
         }
 
         componentWillUnmount() {
@@ -769,28 +817,46 @@ export function apply(ctx) {
           this.offs = [];
         }
 
+        fallbackElement() {
+          const labels = markdownLabels(this.props?.t);
+          return React.createElement(Builtin, {
+            ...this.props,
+            renderSlot: (key, owner) =>
+              key === BODY_SLOT
+                ? React.createElement(MarkdownText, {
+                    text: String(owner?.text ?? ''),
+                    streaming: owner?.running === true,
+                    labels,
+                    variant: 'compact',
+                  })
+                : null,
+          });
+        }
+
         render() {
           this.refreshIdentities();
+          let body;
           try {
-            return renderShadow(this.props);
+            body = renderShadow(this.props);
           } catch (error) {
             const detail = String(error?.stack ?? error?.message ?? error);
             runtime.lastError = detail;
             report(`shadow render error: ${detail}`);
-            const labels = markdownLabels(this.props?.t);
-            return React.createElement(Builtin, {
-              ...this.props,
-              renderSlot: (key, owner) =>
-                key === BODY_SLOT
-                  ? React.createElement(MarkdownText, {
-                      text: String(owner?.text ?? ''),
-                      streaming: owner?.running === true,
-                      labels,
-                      variant: 'compact',
-                    })
-                  : null,
-            });
+            return this.fallbackElement();
           }
+          return React.createElement(
+            ShadowFailureBoundary,
+            {
+              onError: (error, info) => {
+                const detail = `${String(error?.stack ?? error?.message ?? error)} | at ${String(info?.componentStack ?? '')}`;
+                runtime.lastError = detail;
+                report(`shadow child error: ${detail}`);
+              },
+              fallback: this.fallbackElement(),
+              resetKey: `${this.props?.node?.key ?? 'node'}:${Array.isArray(this.props?.node?.data?.blocks) ? this.props.node.data.blocks.length : 0}`,
+            },
+            body,
+          );
         }
       }
 
